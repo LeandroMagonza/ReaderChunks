@@ -24,6 +24,12 @@ public class WebTextExtractorImpl implements TextExtractor {
 
     @Override
     public String extractTextFromUri(Context context, Uri uri) throws IOException {
+        return extractTextFromUri(context, uri, null);
+    }
+
+    @Override
+    public String extractTextFromUri(Context context, Uri uri, String bookId) throws IOException {
+        // Web content doesn't support embedded image extraction, so bookId is ignored
         String url = uri.toString();
         Log.d(TAG, "Extracting text from web URL: " + url);
 

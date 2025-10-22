@@ -180,14 +180,14 @@ public class SettingsDialogManager {
             0
         ));
 
-        // Debug logs category - Commented out as it's not being used
-        /*categories.add(new CategoryItem(
+        // Debug logs category - Enabled for debugging
+        categories.add(new CategoryItem(
             SettingsCategory.DEBUG_LOGS,
             "🐛",
             context.getString(R.string.debug_logs),
             context.getString(R.string.debug_logs_description),
             0
-        ));*/
+        ));
 
         return categories;
     }

@@ -57,6 +57,10 @@ public class MainActivity extends AppCompatActivity implements BookAdapter.OnBoo
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        // Initialize DebugLogger first
+        DebugLogger.init(this);
+        DebugLogger.d("MainActivity", "=== APP STARTED ===");
+
         // Initialize language and theme before setting content view
         languageManager = new LanguageManager(this);
         languageManager.applyStoredLanguage();
@@ -116,6 +120,9 @@ public class MainActivity extends AppCompatActivity implements BookAdapter.OnBoo
             // Recreate activity to apply language changes immediately
             recreate();
         });
+
+        // Set up listener for debug logs
+        settingsDialogManager.setDebugLogsListener(this::showDebugLogsDialog);
     }
 
     private void setupRecyclerView() {
@@ -1121,6 +1128,62 @@ public class MainActivity extends AppCompatActivity implements BookAdapter.OnBoo
 
         // Refresh book progress when returning from reading
         refreshBookProgress();
+    }
+
+    private void showDebugLogsDialog() {
+        try {
+            android.util.Log.d("MainActivity", "showDebugLogsDialog() called");
+            DebugLogger.d("MainActivity", "Opening debug logs dialog...");
+
+            AlertDialog.Builder builder = new AlertDialog.Builder(this);
+            View dialogView = getLayoutInflater().inflate(R.layout.dialog_debug_logs, null);
+            builder.setView(dialogView);
+
+            AlertDialog dialog = builder.create();
+
+            TextView tvDebugLogs = dialogView.findViewById(R.id.tvDebugLogs);
+            android.widget.Button btnClearLogs = dialogView.findViewById(R.id.btnClearLogs);
+            android.widget.Button btnRefreshLogs = dialogView.findViewById(R.id.btnRefreshLogs);
+            android.widget.Button btnCloseDebug = dialogView.findViewById(R.id.btnCloseDebug);
+
+            if (tvDebugLogs == null || btnClearLogs == null || btnRefreshLogs == null || btnCloseDebug == null) {
+                android.util.Log.e("MainActivity", "ERROR: One or more dialog views is null!");
+                Toast.makeText(this, "Error: No se pudo cargar el diálogo de logs", Toast.LENGTH_LONG).show();
+                return;
+            }
+
+            // Load initial logs
+            String logs = DebugLogger.getAllLogs();
+            android.util.Log.d("MainActivity", "Logs loaded, length: " + logs.length());
+            tvDebugLogs.setText(logs);
+
+            btnRefreshLogs.setOnClickListener(v -> {
+                android.util.Log.d("MainActivity", "Refresh logs clicked");
+                tvDebugLogs.setText(DebugLogger.getAllLogs());
+                Toast.makeText(this, "Logs actualizados", Toast.LENGTH_SHORT).show();
+            });
+
+            btnClearLogs.setOnClickListener(v -> {
+                android.util.Log.d("MainActivity", "Clear logs clicked");
+                DebugLogger.clearLogs();
+                tvDebugLogs.setText(getString(R.string.debug_logs_cleared));
+                Toast.makeText(this, getString(R.string.debug_logs_cleared), Toast.LENGTH_SHORT).show();
+            });
+
+            btnCloseDebug.setOnClickListener(v -> {
+                android.util.Log.d("MainActivity", "Close debug dialog clicked");
+                dialog.dismiss();
+            });
+
+            android.util.Log.d("MainActivity", "About to show dialog...");
+            dialog.show();
+            android.util.Log.d("MainActivity", "Dialog shown successfully");
+
+        } catch (Exception e) {
+            android.util.Log.e("MainActivity", "CRASH in showDebugLogsDialog: " + e.getMessage());
+            android.util.Log.e("MainActivity", "Stack trace: " + android.util.Log.getStackTraceString(e));
+            Toast.makeText(this, "Error al abrir logs: " + e.getMessage(), Toast.LENGTH_LONG).show();
+        }
     }
 
     @Override

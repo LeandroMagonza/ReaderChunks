@@ -79,6 +79,11 @@ dependencies {
     // PDFBox for Android
     implementation 'com.tom-roush:pdfbox-android:2.0.27.0'
 
+    // iText7 for Android - fallback for problematic PDFs
+    implementation('com.itextpdf:itext7-core:7.2.5') {
+        exclude group: 'org.bouncycastle'
+    }
+
     // WebView para renderizar y convertir HTML a PDF
     implementation 'androidx.webkit:webkit:1.8.0'
 

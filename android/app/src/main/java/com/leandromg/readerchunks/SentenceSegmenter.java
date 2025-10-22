@@ -12,23 +12,21 @@ public class SentenceSegmenter {
             return paragraphs;
         }
 
-        // Split by double line breaks (empty lines that separate paragraphs)
-        String[] blocks = text.split("\\n\\s*\\n");
+        // Split by one or more line breaks (each line = separate paragraph)
+        // Any number of consecutive \n should create only one paragraph break
+        String[] lines = text.split("\\n+");
 
-        for (String block : blocks) {
-            String cleanBlock = block.trim();
-            if (cleanBlock.isEmpty()) {
+        for (String line : lines) {
+            String cleanLine = line.trim();
+            if (cleanLine.isEmpty()) {
                 continue;
             }
 
-            // Replace single line breaks within the block with spaces (page width line breaks)
-            cleanBlock = cleanBlock.replaceAll("\\n", " ");
-            // Clean up multiple spaces
-            cleanBlock = cleanBlock.replaceAll("\\s+", " ").trim();
+            // Clean up multiple spaces within the line
+            cleanLine = cleanLine.replaceAll("\\s+", " ");
 
-            // Add the complete paragraph as a single line
-            // No punctuation processing - preserve text exactly as it is
-            paragraphs.add(cleanBlock);
+            // Each line is a separate paragraph
+            paragraphs.add(cleanLine);
         }
 
         return paragraphs;

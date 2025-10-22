@@ -19,6 +19,9 @@ import android.widget.Toast;
 import android.widget.ArrayAdapter;
 import android.widget.AdapterView;
 import android.widget.Button;
+import android.widget.ImageView;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.SwitchCompat;
@@ -26,6 +29,7 @@ import androidx.appcompat.widget.SwitchCompat;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 
+import java.io.File;
 import java.util.ArrayList;
 import java.util.Date;
 import java.util.List;
@@ -53,6 +57,7 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
     private ProgressBar progressCircle;
     private TextView tvProgressPercentage;
     private ScrollView scrollView;
+    private LinearLayout imageContainer;
 
     private BookCacheManager cacheManager;
     private BufferManager bufferManager;
@@ -148,6 +153,9 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
         progressCircle = findViewById(R.id.progressCircle);
         tvProgressPercentage = findViewById(R.id.tvProgressPercentage);
         scrollView = findViewById(R.id.scrollView);
+
+        // Get the LinearLayout that contains the TextView
+        imageContainer = (LinearLayout) tvSentence.getParent();
     }
 
     private void setupManagers() {
@@ -233,7 +241,11 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
         Intent intent = getIntent();
         String bookId = intent.getStringExtra("book_id");
 
+        DebugLogger.d("SentenceReaderActivity", "=== LOAD BOOK START ===");
+        DebugLogger.d("SentenceReaderActivity", "bookId: " + bookId);
+
         if (bookId == null) {
+            DebugLogger.d("SentenceReaderActivity", "ERROR: bookId is null!");
             Toast.makeText(this, getString(R.string.error_book_not_found), Toast.LENGTH_SHORT).show();
             finish();
             return;
@@ -241,21 +253,41 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
 
         executor.execute(() -> {
             try {
+                DebugLogger.d("SentenceReaderActivity", "Loading book meta...");
                 currentBook = cacheManager.loadBookMeta(bookId);
                 currentParagraphIndex = currentBook.getCurrentPosition();
                 int savedCharPosition = currentBook.getCurrentCharPosition();
 
+                DebugLogger.d("SentenceReaderActivity", "Book meta loaded: title=" + currentBook.getTitle());
+                DebugLogger.d("SentenceReaderActivity", "Total paragraphs: " + currentBook.getTotalSentences());
+                DebugLogger.d("SentenceReaderActivity", "Current position: " + currentParagraphIndex);
+                DebugLogger.d("SentenceReaderActivity", "Saved char position: " + savedCharPosition);
+
                 runOnUiThread(() -> {
                     // Load saved reading mode
                     isFullParagraphMode = currentBook.isFullParagraphMode();
+                    DebugLogger.d("SentenceReaderActivity", "Reading mode: " + (isFullParagraphMode ? "PARAGRAPH" : "SENTENCE"));
 
                     // Initialize buffer with both paragraph and character position
-                    bufferManager.initializeWithCharPosition(bookId, currentBook.getTotalSentences(),
-                                                           currentParagraphIndex, savedCharPosition, this);
-                    updateDisplay();
+                    DebugLogger.d("SentenceReaderActivity", "Initializing buffer manager...");
+                    try {
+                        bufferManager.initializeWithCharPosition(bookId, currentBook.getTotalSentences(),
+                                                               currentParagraphIndex, savedCharPosition, this);
+                        DebugLogger.d("SentenceReaderActivity", "Buffer manager initialized successfully");
+
+                        DebugLogger.d("SentenceReaderActivity", "Calling updateDisplay...");
+                        updateDisplay();
+                        DebugLogger.d("SentenceReaderActivity", "=== LOAD BOOK COMPLETE ===");
+                    } catch (Exception e) {
+                        DebugLogger.d("SentenceReaderActivity", "CRASH in buffer initialization: " + e.getMessage());
+                        DebugLogger.d("SentenceReaderActivity", "Stack trace: " + Log.getStackTraceString(e));
+                        throw e;
+                    }
                 });
 
             } catch (Exception e) {
+                DebugLogger.d("SentenceReaderActivity", "CRASH in loadBook: " + e.getMessage());
+                DebugLogger.d("SentenceReaderActivity", "Stack trace: " + Log.getStackTraceString(e));
                 runOnUiThread(() -> {
                     Toast.makeText(this, getString(R.string.error_loading_book, e.getMessage()), Toast.LENGTH_SHORT).show();
                     finish();
@@ -633,13 +665,299 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
         }
     }
 
+    /**
+     * Check if text contains image markers and process them
+     */
+    private String processImageMarkers(String text) {
+        if (text == null || !text.contains("[IMG:")) {
+            // Clear any existing images when no markers present
+            clearImages();
+            return text;
+        }
+
+        // Clear existing images first
+        clearImages();
+
+        DebugLogger.d("SentenceReaderActivity", "Processing image markers in text: " + text.substring(0, Math.min(100, text.length())));
+
+        try {
+            StringBuilder processedText = new StringBuilder();
+            int currentPos = 0;
+
+            while (currentPos < text.length()) {
+                int markerStart = text.indexOf("[IMG:", currentPos);
+
+                if (markerStart == -1) {
+                    // No more markers, append rest of text
+                    processedText.append(text.substring(currentPos));
+                    break;
+                }
+
+                // Append text before marker
+                if (markerStart > currentPos) {
+                    processedText.append(text.substring(currentPos, markerStart));
+                }
+
+                // Find end of marker
+                int markerEnd = text.indexOf("]", markerStart);
+                if (markerEnd == -1) {
+                    // Malformed marker, skip rest
+                    DebugLogger.d("SentenceReaderActivity", "WARNING: Malformed image marker, missing ]");
+                    processedText.append(text.substring(markerStart));
+                    break;
+                }
+
+                // Extract marker content: [IMG:hash:description]
+                String marker = text.substring(markerStart, markerEnd + 1);
+                DebugLogger.d("SentenceReaderActivity", "Found marker: " + marker);
+
+                // Parse marker: [IMG:hash:description]
+                String markerContent = marker.substring(5, marker.length() - 1); // Remove [IMG: and ]
+                String[] parts = markerContent.split(":", 2); // Split into hash and description
+
+                if (parts.length >= 1) {
+                    String imageHash = parts[0].trim();
+                    String altText = parts.length > 1 ? parts[1].trim() : "Imagen";
+
+                    DebugLogger.d("SentenceReaderActivity", "Parsed - Hash: " + imageHash + ", Alt: " + altText);
+
+                    // Add image to container
+                    addImageToContainer(imageHash, altText);
+                } else {
+                    DebugLogger.d("SentenceReaderActivity", "WARNING: Could not parse marker: " + marker);
+                }
+
+                // Move past this marker
+                currentPos = markerEnd + 1;
+            }
+
+            DebugLogger.d("SentenceReaderActivity", "Processed text length: " + processedText.length());
+            return processedText.toString();
+
+        } catch (Exception e) {
+            DebugLogger.d("SentenceReaderActivity", "ERROR in processImageMarkers: " + e.getMessage());
+            Log.e("SentenceReader", "Error processing image markers", e);
+            // Return original text if processing fails
+            return text;
+        }
+    }
+
+    /**
+     * Add image to the container
+     */
+    private void addImageToContainer(String imageHash, String altText) {
+        try {
+            DebugLogger.d("SentenceReaderActivity", "Adding image to container: " + imageHash);
+
+            // Get book directory
+            String bookId = getIntent().getStringExtra("book_id");
+            if (bookId == null) {
+                DebugLogger.d("SentenceReaderActivity", "ERROR: bookId is null in addImageToContainer");
+                return;
+            }
+
+            // Use bookId directly - it's already the correct hash from BookCacheManager
+            File imageFile = new File(getFilesDir(), "books/" + bookId + "/images/" + imageHash + ".jpg");
+
+            DebugLogger.d("SentenceReaderActivity", "Image file path: " + imageFile.getAbsolutePath());
+            DebugLogger.d("SentenceReaderActivity", "Image file exists: " + imageFile.exists());
+
+            if (!imageFile.exists()) {
+                // Image file doesn't exist, show placeholder text
+                DebugLogger.d("SentenceReaderActivity", "Image file not found, showing placeholder");
+                TextView placeholderText = new TextView(this);
+                placeholderText.setText("[Imagen: " + altText + "]");
+                placeholderText.setTextAlignment(TextView.TEXT_ALIGNMENT_CENTER);
+                placeholderText.setPadding(16, 8, 16, 8);
+                placeholderText.setTextColor(getColor(R.color.text_secondary));
+                placeholderText.setTextSize(14);
+
+                imageContainer.addView(placeholderText);
+                DebugLogger.d("SentenceReaderActivity", "Placeholder added successfully");
+                return;
+            }
+
+            // Create ImageView with robust error handling
+            ImageView imageView = new ImageView(this);
+            Bitmap bitmap = null;
+
+            try {
+                DebugLogger.d("SentenceReaderActivity", "Decoding image file...");
+                // Load image from file with error handling
+                bitmap = BitmapFactory.decodeFile(imageFile.getAbsolutePath());
+
+                if (bitmap != null) {
+                    DebugLogger.d("SentenceReaderActivity", "Bitmap decoded successfully: " + bitmap.getWidth() + "x" + bitmap.getHeight());
+                    imageView.setImageBitmap(bitmap);
+                    imageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
+                    imageView.setAdjustViewBounds(true);
+
+                    // Set layout parameters
+                    LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    );
+                    params.setMargins(16, 16, 16, 16);
+                    imageView.setLayoutParams(params);
+
+                    // Add click listener for zoom (with final bitmap reference)
+                    final Bitmap finalBitmap = bitmap;
+                    imageView.setOnClickListener(v -> showImageZoom(finalBitmap, altText));
+
+                    // Add image view to container (at the end)
+                    imageContainer.addView(imageView);
+                    DebugLogger.d("SentenceReaderActivity", "ImageView added successfully to container");
+                } else {
+                    // Bitmap decode failed, show placeholder
+                    DebugLogger.d("SentenceReaderActivity", "Bitmap decode returned null");
+                    showImagePlaceholder(altText + " (Error al cargar imagen)");
+                }
+
+            } catch (Exception e) {
+                // Image loading crashed, show error placeholder and log
+                Log.e("SentenceReader", "Error loading image " + imageFile.getAbsolutePath() + ": " + e.getMessage());
+                showImagePlaceholder(altText + " (Imagen corrupta)");
+            } catch (OutOfMemoryError e) {
+                // Out of memory error, show placeholder and log
+                Log.e("SentenceReader", "Out of memory loading image " + imageFile.getAbsolutePath());
+                showImagePlaceholder(altText + " (Imagen demasiado grande)");
+            }
+
+        } catch (Exception e) {
+            Log.e("SentenceReader", "Error loading image: " + e.getMessage());
+        }
+    }
+
+    /**
+     * Clear all images from container
+     */
+    private void clearImages() {
+        if (imageContainer == null || tvSentence == null) return;
+
+        try {
+            DebugLogger.d("SentenceReaderActivity", "Clearing images, container has " + imageContainer.getChildCount() + " children");
+
+            // Remove all children except tvSentence
+            int childCount = imageContainer.getChildCount();
+            for (int i = childCount - 1; i >= 0; i--) {
+                View child = imageContainer.getChildAt(i);
+                if (child != tvSentence) {
+                    imageContainer.removeViewAt(i);
+                    DebugLogger.d("SentenceReaderActivity", "Removed child at index " + i);
+                }
+            }
+
+            DebugLogger.d("SentenceReaderActivity", "Images cleared, container now has " + imageContainer.getChildCount() + " children");
+        } catch (Exception e) {
+            DebugLogger.d("SentenceReaderActivity", "Error clearing images: " + e.getMessage());
+            Log.e("SentenceReader", "Error clearing images: " + e.getMessage());
+        }
+    }
+
+    /**
+     * Show image in zoom dialog with error handling
+     */
+    private void showImageZoom(Bitmap bitmap, String altText) {
+        try {
+            if (bitmap == null || bitmap.isRecycled()) {
+                Toast.makeText(this, "No se puede mostrar la imagen", Toast.LENGTH_SHORT).show();
+                return;
+            }
+
+            AlertDialog.Builder builder = new AlertDialog.Builder(this);
+
+            ImageView zoomImageView = new ImageView(this);
+            zoomImageView.setImageBitmap(bitmap);
+            zoomImageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
+            zoomImageView.setAdjustViewBounds(true);
+
+            builder.setView(zoomImageView);
+            builder.setTitle(altText);
+            builder.setPositiveButton("Cerrar", null);
+
+            AlertDialog dialog = builder.create();
+            dialog.show();
+
+        } catch (Exception e) {
+            Log.e("SentenceReader", "Error showing image zoom: " + e.getMessage());
+            Toast.makeText(this, "Error al mostrar la imagen", Toast.LENGTH_SHORT).show();
+        }
+    }
+
+    /**
+     * Show image placeholder when image cannot be loaded
+     */
+    private void showImagePlaceholder(String errorText) {
+        try {
+            DebugLogger.d("SentenceReaderActivity", "Showing image placeholder: " + errorText);
+            TextView placeholderText = new TextView(this);
+            placeholderText.setText("[Imagen: " + errorText + "]");
+            placeholderText.setTextAlignment(TextView.TEXT_ALIGNMENT_CENTER);
+            placeholderText.setPadding(16, 8, 16, 8);
+            placeholderText.setTextColor(getColor(R.color.text_secondary));
+            placeholderText.setTextSize(14);
+            placeholderText.setBackgroundColor(getColor(android.R.color.transparent));
+
+            // Set layout parameters
+            LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT,
+                LinearLayout.LayoutParams.WRAP_CONTENT
+            );
+            params.setMargins(16, 8, 16, 8);
+            placeholderText.setLayoutParams(params);
+
+            imageContainer.addView(placeholderText);
+            DebugLogger.d("SentenceReaderActivity", "Placeholder added successfully");
+        } catch (Exception e) {
+            DebugLogger.d("SentenceReaderActivity", "Error showing placeholder: " + e.getMessage());
+            Log.e("SentenceReader", "Error showing placeholder: " + e.getMessage());
+        }
+    }
+
+    /**
+     * Generate book hash - same as in PDFTextExtractorImpl
+     */
+    private String generateBookHash(String bookId) {
+        try {
+            java.security.MessageDigest md = java.security.MessageDigest.getInstance("MD5");
+            byte[] hash = md.digest(bookId.getBytes());
+            StringBuilder sb = new StringBuilder();
+            for (byte b : hash) {
+                sb.append(String.format("%02x", b));
+            }
+            return sb.toString();
+        } catch (Exception e) {
+            return String.valueOf(bookId.hashCode());
+        }
+    }
+
     private void updateDisplay() {
-        if (currentBook == null) return;
+        DebugLogger.d("SentenceReaderActivity", "updateDisplay() called");
+
+        if (currentBook == null) {
+            DebugLogger.d("SentenceReaderActivity", "ERROR: currentBook is null in updateDisplay!");
+            return;
+        }
+
+        DebugLogger.d("SentenceReaderActivity", "Current book: " + currentBook.getTitle());
+        DebugLogger.d("SentenceReaderActivity", "Reading mode: " + (isFullParagraphMode ? "PARAGRAPH" : "SENTENCE"));
 
         if (isFullParagraphMode) {
             // Display full paragraph
+            DebugLogger.d("SentenceReaderActivity", "Getting current paragraph text...");
             String currentParagraph = bufferManager.getCurrentParagraphText();
-            if (currentParagraph == null || currentParagraph.startsWith("Error:")) {
+
+            if (currentParagraph == null) {
+                DebugLogger.d("SentenceReaderActivity", "ERROR: currentParagraph is null!");
+                tvSentence.setText("Cargando...");
+                return;
+            }
+
+            DebugLogger.d("SentenceReaderActivity", "Paragraph text length: " + currentParagraph.length());
+            DebugLogger.d("SentenceReaderActivity", "Paragraph preview: " + currentParagraph.substring(0, Math.min(100, currentParagraph.length())));
+
+            if (currentParagraph.startsWith("Error:")) {
+                DebugLogger.d("SentenceReaderActivity", "ERROR in paragraph text: " + currentParagraph);
                 tvSentence.setText("Cargando...");
                 return;
             }
@@ -647,28 +965,44 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
             // Additional safety check for empty paragraphs
             currentParagraph = currentParagraph.trim();
             if (currentParagraph.isEmpty()) {
+                DebugLogger.d("SentenceReaderActivity", "WARNING: Paragraph is empty after trim");
                 tvSentence.setText("Párrafo vacío");
                 return;
             }
+
+            // Process image markers first
+            DebugLogger.d("SentenceReaderActivity", "Processing image markers...");
+            String processedText = processImageMarkers(currentParagraph);
+            DebugLogger.d("SentenceReaderActivity", "Image markers processed, text length: " + (processedText != null ? processedText.length() : "null"));
 
             // Apply bionic reading based on mode
             if (settingsManager != null) {
                 BionicTextProcessor.BionicMode bionicMode = settingsManager.getBionicReadingMode();
                 if (bionicMode != BionicTextProcessor.BionicMode.OFF) {
-                    tvSentence.setText(BionicTextProcessor.process(currentParagraph, bionicMode), TextView.BufferType.SPANNABLE);
+                    tvSentence.setText(BionicTextProcessor.process(processedText, bionicMode), TextView.BufferType.SPANNABLE);
                 } else {
-                    tvSentence.setText(currentParagraph);
+                    tvSentence.setText(processedText);
                 }
             } else {
-                tvSentence.setText(currentParagraph);
+                tvSentence.setText(processedText);
             }
 
             // Restore scroll position based on character position
             restoreScrollPosition();
         } else {
             // Display current sentence (bite-size mode)
+            DebugLogger.d("SentenceReaderActivity", "Getting current sentence...");
             String currentSentence = bufferManager.getCurrentSentence();
+            DebugLogger.d("SentenceReaderActivity", "Got sentence, length: " + (currentSentence != null ? currentSentence.length() : "null"));
+
+            if (currentSentence == null) {
+                DebugLogger.d("SentenceReaderActivity", "ERROR: currentSentence is null!");
+                tvSentence.setText("Cargando...");
+                return;
+            }
+
             if (currentSentence.startsWith("Error:")) {
+                DebugLogger.d("SentenceReaderActivity", "ERROR in sentence: " + currentSentence);
                 // Handle error cases
                 tvSentence.setText("Cargando...");
                 return;
@@ -677,22 +1011,32 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
             // Additional safety check for empty sentences
             currentSentence = currentSentence.trim();
             if (currentSentence.isEmpty()) {
+                DebugLogger.d("SentenceReaderActivity", "WARNING: Sentence is empty, skipping to next");
                 // If sentence is empty, move to next sentence
                 nextSentence();
                 return;
             }
 
+            DebugLogger.d("SentenceReaderActivity", "Sentence preview: " + currentSentence.substring(0, Math.min(100, currentSentence.length())));
+
+            // Process image markers first
+            DebugLogger.d("SentenceReaderActivity", "Processing image markers for sentence...");
+            String processedText = processImageMarkers(currentSentence);
+            DebugLogger.d("SentenceReaderActivity", "Image markers processed");
+
             // Apply bionic reading based on mode
+            DebugLogger.d("SentenceReaderActivity", "Applying bionic reading...");
             if (settingsManager != null) {
                 BionicTextProcessor.BionicMode bionicMode = settingsManager.getBionicReadingMode();
                 if (bionicMode != BionicTextProcessor.BionicMode.OFF) {
-                    tvSentence.setText(BionicTextProcessor.process(currentSentence, bionicMode), TextView.BufferType.SPANNABLE);
+                    tvSentence.setText(BionicTextProcessor.process(processedText, bionicMode), TextView.BufferType.SPANNABLE);
                 } else {
-                    tvSentence.setText(currentSentence);
+                    tvSentence.setText(processedText);
                 }
             } else {
-                tvSentence.setText(currentSentence);
+                tvSentence.setText(processedText);
             }
+            DebugLogger.d("SentenceReaderActivity", "Text set successfully");
         }
 
         // Update current positions from buffer manager
@@ -1584,34 +1928,59 @@ public class SentenceReaderActivity extends AppCompatActivity implements BufferM
 
 
     private void showDebugLogsDialog() {
-        AlertDialog.Builder builder = new AlertDialog.Builder(this);
-        View dialogView = getLayoutInflater().inflate(R.layout.dialog_debug_logs, null);
-        builder.setView(dialogView);
+        try {
+            Log.d("SentenceReader", "showDebugLogsDialog() called");
+            DebugLogger.d("SentenceReaderActivity", "Opening debug logs dialog...");
 
-        AlertDialog dialog = builder.create();
+            AlertDialog.Builder builder = new AlertDialog.Builder(this);
+            View dialogView = getLayoutInflater().inflate(R.layout.dialog_debug_logs, null);
+            builder.setView(dialogView);
 
-        TextView tvDebugLogs = dialogView.findViewById(R.id.tvDebugLogs);
-        Button btnClearLogs = dialogView.findViewById(R.id.btnClearLogs);
-        Button btnRefreshLogs = dialogView.findViewById(R.id.btnRefreshLogs);
-        Button btnCloseDebug = dialogView.findViewById(R.id.btnCloseDebug);
+            AlertDialog dialog = builder.create();
 
-        // Load initial logs
-        tvDebugLogs.setText(DebugLogger.getAllLogs());
+            TextView tvDebugLogs = dialogView.findViewById(R.id.tvDebugLogs);
+            Button btnClearLogs = dialogView.findViewById(R.id.btnClearLogs);
+            Button btnRefreshLogs = dialogView.findViewById(R.id.btnRefreshLogs);
+            Button btnCloseDebug = dialogView.findViewById(R.id.btnCloseDebug);
 
-        btnRefreshLogs.setOnClickListener(v -> {
-            tvDebugLogs.setText(DebugLogger.getAllLogs());
-            Toast.makeText(this, "Logs actualizados", Toast.LENGTH_SHORT).show();
-        });
+            if (tvDebugLogs == null || btnClearLogs == null || btnRefreshLogs == null || btnCloseDebug == null) {
+                Log.e("SentenceReader", "ERROR: One or more dialog views is null!");
+                Toast.makeText(this, "Error: No se pudo cargar el diálogo de logs", Toast.LENGTH_LONG).show();
+                return;
+            }
 
-        btnClearLogs.setOnClickListener(v -> {
-            DebugLogger.clearLogs();
-            tvDebugLogs.setText(getString(R.string.debug_logs_cleared));
-            Toast.makeText(this, getString(R.string.debug_logs_cleared), Toast.LENGTH_SHORT).show();
-        });
+            // Load initial logs
+            String logs = DebugLogger.getAllLogs();
+            Log.d("SentenceReader", "Logs loaded, length: " + logs.length());
+            tvDebugLogs.setText(logs);
 
-        btnCloseDebug.setOnClickListener(v -> dialog.dismiss());
+            btnRefreshLogs.setOnClickListener(v -> {
+                Log.d("SentenceReader", "Refresh logs clicked");
+                tvDebugLogs.setText(DebugLogger.getAllLogs());
+                Toast.makeText(this, "Logs actualizados", Toast.LENGTH_SHORT).show();
+            });
 
-        dialog.show();
+            btnClearLogs.setOnClickListener(v -> {
+                Log.d("SentenceReader", "Clear logs clicked");
+                DebugLogger.clearLogs();
+                tvDebugLogs.setText(getString(R.string.debug_logs_cleared));
+                Toast.makeText(this, getString(R.string.debug_logs_cleared), Toast.LENGTH_SHORT).show();
+            });
+
+            btnCloseDebug.setOnClickListener(v -> {
+                Log.d("SentenceReader", "Close debug dialog clicked");
+                dialog.dismiss();
+            });
+
+            Log.d("SentenceReader", "About to show dialog...");
+            dialog.show();
+            Log.d("SentenceReader", "Dialog shown successfully");
+
+        } catch (Exception e) {
+            Log.e("SentenceReader", "CRASH in showDebugLogsDialog: " + e.getMessage());
+            Log.e("SentenceReader", "Stack trace: " + Log.getStackTraceString(e));
+            Toast.makeText(this, "Error al abrir logs: " + e.getMessage(), Toast.LENGTH_LONG).show();
+        }
     }
 
     @Override

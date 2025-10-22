@@ -42,6 +42,9 @@ public class BufferManager {
         this.totalParagraphs = totalParagraphs;
         this.listener = listener;
 
+        // DEBUG: Log critical initialization info
+        DebugLogger.d("BufferManager", "INIT: bookId=" + bookId + ", totalParagraphs=" + totalParagraphs + ", startIndex=" + startParagraphIndex);
+
         // Clear existing buffers
         clearBuffers();
 

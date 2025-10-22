@@ -1,0 +1,13 @@
+Documento con imagenes
+
+Este PDF contiene principalmente imagenes. Las imagenes se mostraran a continuacion:
+
+--- Pagina 1 ---
+
+[IMG:img_001:Imagen de la pagina 1]
+
+--- Pagina 2 ---
+
+[IMG:img_002:Imagen de la pagina 2]
+
+Nota: Este documento parece ser un PDF escaneado o con contenido principalmente visual. Las imagenes se han extraido para su visualizacion.

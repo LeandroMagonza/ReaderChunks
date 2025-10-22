@@ -24,6 +24,12 @@ public class EPUBTextExtractorImpl implements TextExtractor {
 
     @Override
     public String extractTextFromUri(Context context, Uri uri) throws IOException {
+        return extractTextFromUri(context, uri, null);
+    }
+
+    @Override
+    public String extractTextFromUri(Context context, Uri uri, String bookId) throws IOException {
+        // EPUB files don't support embedded image extraction yet, so bookId is ignored
         // Defensive check: this extractor should never be called for web URLs
         String scheme = uri.getScheme();
         if ("http".equals(scheme) || "https".equals(scheme)) {

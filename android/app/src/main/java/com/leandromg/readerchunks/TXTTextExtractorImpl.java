@@ -17,6 +17,12 @@ public class TXTTextExtractorImpl implements TextExtractor {
 
     @Override
     public String extractTextFromUri(Context context, Uri uri) throws IOException {
+        return extractTextFromUri(context, uri, null);
+    }
+
+    @Override
+    public String extractTextFromUri(Context context, Uri uri, String bookId) throws IOException {
+        // TXT files don't support images, so bookId is ignored
         // Defensive check: this extractor should never be called for web URLs
         String scheme = uri.getScheme();
         if ("http".equals(scheme) || "https".equals(scheme)) {

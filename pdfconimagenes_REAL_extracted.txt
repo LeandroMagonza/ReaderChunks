@@ -1,0 +1,3116 @@
+📖 Documento Real Procesado con iText7
+
+Archivo: pdfconimagenes.pdf
+Total de páginas: 523
+Procesado el: Thu Oct 16 02:09:37 ART 2025
+
+=== PÁGINA 1 ===
+[IMG:a5b6da12:Imagen de página 1 (img_a5b6da12_page1.png)]
+(Solo imágenes)
+
+=== PÁGINA 2 ===
+
+Texto:
+Ross and Wilson 
+Anatomy 
+& 
+Physiology 
+in Health and Illness
+12th Edition
+
+=== PÁGINA 3 ===
+
+Texto:
+For Elsevier:
+Content Strategist: Mairi McCubbin
+Content Development Specialist: Sheila Black
+Project Manager: Caroline Jones
+Designer: Christian Bilbow
+Illustration Manager: Jennifer Rose
+
+=== PÁGINA 4 ===
+
+Texto:
+Ross and Wilson 
+Anatomy 
+&
+Physiology 
+in Health and Illness
+12th Edition
+Anne Waugh BSc(Hons) MSc CertEd SRN RNT FHEA
+Senior Teaching Fellow and Director of Academic Quality, School of Nursing, Midwifery and Social Care, 
+Edinburgh Napier University, Edinburgh, UK
+Allison Grant BSc PhD RGN
+Lecturer, Division of Biological and Biomedical Sciences, Glasgow Caledonian University, Glasgow, UK
+Illustrations by Graeme Chambers
+Edinburgh   London   New York   Oxford   Philadelphia   St Louis   Sydney   Toronto   2014
+
+=== PÁGINA 5 ===
+
+Texto:
+© 2014 Elsevier Ltd. All rights reserved.
+Twelfth Edition: 2014
+Eleventh Edition: 2010
+Tenth Edition: 2006
+Ninth Edition: 2002
+Eighth Edition: 2001
+Seventh Edition: 1998
+No part of this publication may be reproduced or transmitted in any form or by any means, electronic or mechanical, 
+including photocopying, recording, or any information storage and retrieval system, without permission in writing 
+from the publisher. Details on how to seek permission, further information about the Publisher’s permissions policies 
+and our arrangements with organizations such as the Copyright Clearance Center and the Copyright Licensing 
+Agency, can be found at our website: www.elsevier.com/permissions.
+This book and the individual contributions contained in it are protected under copyright by the Publisher  
+(other than as may be noted herein).
+© 1997 Pearson Professional Limited
+© 1990, 1987, 1981, 1973 Longman Group Limited
+© 1968, 1966, 1963 E & S Livingstone Ltd.
+ISBN 978-0-7020-5325-2
+International ISBN 978-0-7020-5326-9
+E-ISBN 978-0-7020-5321-4
+British Library Cataloguing in Publication Data
+A catalogue record for this book is available from the British Library
+Library of Congress Cataloging in Publication Data
+A catalog record for this book is available from the Library of Congress
+Notices
+Knowledge and best practice in this field are constantly changing. As new research and experience broaden our 
+understanding, changes in research methods, professional practices, or medical treatment may become necessary.
+Practitioners and researchers must always rely on their own experience and knowledge in evaluating and using any 
+information, methods, compounds, or experiments described herein. In using such information or methods they 
+should be mindful of their own safety and the safety of others, including parties for whom they have a professional 
+responsibility.
+With respect to any drug or pharmaceutical products identified, readers are advised to check the most current 
+information provided (i) on procedures featured or (ii) by the manufacturer of each product to be administered,  
+to verify the recommended dose or formula, the method and duration of administration, and contraindications.  
+It is the responsibility of practitioners, relying on their own experience and knowledge of their patients, to make 
+diagnoses, to determine dosages and the best treatment for each individual patient, and to take all appropriate safety 
+precautions.
+To the fullest extent of the law, neither the Publisher nor the authors, contributors, or editors, assume any liability 
+for any injury and/or damage to persons or property as a matter of products liability, negligence or otherwise, or 
+from any use or operation of any methods, products, instructions, or ideas contained in the material herein.
+The  
+publisher’s 
+policy is to use
+paper manufactured 
+from sustainable forests
+Printed in China
+
+=== PÁGINA 6 ===
+
+Texto:
+Contents
+Evolve online resources: https://evolve.elsevier.com/Waugh/anatomy/
+Evolve online resources vi
+Preface vii
+Acknowledgements viii
+Common prefixes, suffixes and roots ix
+Key xi
+Section 1 The body and its constituents 1
+1 Introduction to the human body 3
+2 Introduction to the chemistry of life 21
+3 The cells, tissues and organisation of the body 31
+Section 2 Communication 59
+4 The blood 61
+5 The cardiovascular system 81
+6 The lymphatic system 133
+7 The nervous system 143
+8 The special senses 191
+9 The endocrine system 215
+Section 3 Intake of raw materials and elimination of waste 239
+10 The respiratory system 241
+11 Introduction to nutrition 273
+12 The digestive system 285
+13 The urinary system 337
+Section 4 Protection and survival 359
+14 The skin 361
+15 Resistance and immunity 375
+16 The musculoskeletal system 389
+17 Introduction to genetics 437
+18 The reproductive systems 449
+Glossary 471
+Normal values 479
+Bibliography 481
+Index 483
+v
+
+=== PÁGINA 7 ===
+(Sin contenido extraíble)
+
+=== PÁGINA 8 ===
+
+Texto:
+Preface
+Ross and Wilson has been a core text for students of micrographs and photographs have been included to 
+anatomy and physiology for over 50 years. This latest provide detailed and enlightening views of many ana-
+edition continues to be aimed at healthcare professionals tomical features.
+including nurses, students of nursing, the allied health This edition is accompanied by a companion  
+professions and complementary therapies, paramedics website (https://evolve.elsevier.com/Waugh/anatomy/) 
+and ambulance technicians, many of whom have found with over 100 animations and an extensive range of  
+previous editions invaluable. It retains the straightfor- online self-test activities that reflect the content of each 
+ward approach to the description of body systems and chapter. The material in this textbook is also supported 
+th
+how they work. The anatomy and physiology of health is  by the new 4 edition of the accompanying study guide, 
+supplemented by new sections describing common  which gives students who prefer paper-based activities 
+age-related changes to structure and function, before  the opportunity to test their learning and improve their 
+considering the pathology and pathophysiology of some knowledge.
+important disorders and diseases. The features from the previous edition have been 
+The human body is presented system by system. The retained and revised, including learning outcomes, a list 
+reader must, however, remember that physiology is an of common prefixes, suffixes and roots, and extensive 
+integrated subject and that, although the systems are con- in-text chapter cross-references. The comprehensive glos-
+sidered in separate chapters, all function cooperatively to sary has been extended. New sections outlining the impli-
+maintain health. The first three chapters provide an over- cations of normal ageing on the structure and function of 
+view of the body and describe its main structures. body systems have been prepared for this edition. Some 
+The later chapters are organised into three further sec- biological values, extracted from the text, are presented 
+tions, reflecting those areas essential for normal body as an appendix for easy reference. In some cases, slight 
+function: communication; intake of raw materials and variations in ‘normals’ may be found in other texts and 
+elimination of waste; and protection and survival. Much used in clinical practice.
+of the material for this edition has been revised and 
+rewritten. Many of the diagrams have been revised and, Anne Waugh
+based on reader feedback, more new coloured electron Allison Grant
+vii
+
+=== PÁGINA 9 ===
+
+Texto:
+Acknowledgements
+We are indebted to the many readers of the eleventh edition for 
+Authors’ Acknowledgements
+their feedback and constructive comments, many of which have 
+The twelfth edition of this textbook would not have been possible 
+influenced the current revision.
+without the efforts of many people. In preparing this edition, we 
+We are also grateful to the staff of Elsevier, particularly Mairi 
+have continued to build on the foundations established by Kathleen 
+McCubbin, Sheila Black, Caroline Jones for their continuing support.
+Wilson and we would like to acknowledge her immense contribu-
+Thanks are also due to our families, Andy, Michael, Seona and 
+tion to the success of this title.
+Struan, for their continued patience, support and acceptance of lost 
+Thanks are due once again to Graeme Chambers for his patience 
+evenings and weekends.
+in the preparation of the new and revised artwork.
+Figure 5.54 Zephyr/Science Photo Library
+Publisher’s Acknowledgements
+Figure 5.56A Alex Barte/Science Photo Library
+The following figures are reproduced with kind permission.
+Figure 5.56B David M Martin MD/Science Photo Library
+Figures 1.1, 1.16, 3.15C, 3.19B, 6.6, 8.2, 10.12B, 12.5B, 13.6, 14.1, 14.5, 
+Figure 7.4 CMEABG – UCBL1, ISM/Science Photo Library
+16.55, 18.18A Steve G Schmeissner/Science Photo Library
+Figures 7.11, 17.1 Standring S et al (2004) Gray’s anatomy: the anatomi-
+Figure 1.6 National Cancer Institute/Science Photo Library
+cal basis of clinical practice 39th edn Churchill Livingstone: 
+Figure 1.19 Thierry Berrod, Mona Lisa Production/Science Photo 
+Edinburgh
+Library
+Figure 7.22 Penfield W, Rasmussen T (1950) The cerebral cortex of 
+Figure 1.21 United Nations (2012) Population Ageing and Development 
+man. Macmillan, New York. © 1950 Macmillan Publishing Co., 
+2012, wall chart. Department for Economic and Social Affairs, 
+renewed 1978 Theodore Rasmussen.
+Population Division, New York.
+Figure 7.37 Thibodeau GA, Patton KT (2007) Anthony’s Textbook 
+Figure 3.2B Hermann Schillers, Prof. Dr H Oberleithner, University 
+th
+of anatomy and Physiology 18 edn Mosby: St Louis
+Hospital of Muenster/Science Photo Library
+Figure 8.27 Martini, Nath & Bartholomew 2012 Fundamentals of 
+Figure 3.3 Bill Longcore/Science Photo Library
+th
+Anatomy and Physiology 9 edn Pearson (Fig. 17.13, p. 566)
+Figure 3.4 Science Photo Library
+Figures 8.11C, 8.12 Paul Parker/Science Photo Library
+Figure 3.5 Dr Torsten Wittmann/Science Photo Library
+Figure 8.25 Sue Ford/Science Photo Library. Reproduced with 
+Figure 3.6 Eye of Science/Science Photo Library
+permission.
+Figure 3.9 Dr Gopal Murti/Science Photo Library
+Figures 8.26, 9.20, 10.27 Dr P Marazzi/Science Photo Library. Repro-
+Figures 3.14, 4.4A, 5.3, 12.21 Telser B, Young AG, Baldwin KM (2007) 
+duced with permission
+Elsevier’s integrated histology Mosby: Edinburgh
+Figure 9.14 George Bernard/Science Photo Library
+Figure 3.17 Medimage/Science Photo Library
+Figure 9.15 John Radcliffe Hospital/Science Photo Library
+Figures 3.18B, 4.2, 5.46A, 16.68 Biophoto Associates/Science Photo 
+Figures 9.16, 9.17 Science Photo Library
+Library
+Figure 10.19 Hossler, Custom Medical Stock Photo/Science Photo 
+Figure 3.23B Professors PM Motta, PM Andrews, KR Porter &  
+Library
+J Vial/Science Photo Library
+Figure 10.29 Dr Tony Brain/Science Photo Library
+Figure 3.24B R Bick, B Poindexter, UT Medical School/Science Photo 
+Figure 11.3 Tony McConnell/Science Photo Library
+Library
+Figure 13.5 Susumu Nishinaga/Science Photo Library
+Figures 3.27, 7.10, 13.18 Young B, Lowe JS, Stevens A et al (2006) 
+Figure 13.8 Christopher Riethmuller, Prof. Dr H Oberleithner,  
+Wheater’s functional histology: a text and colour atlas Edinburgh: 
+University Hospital of Muenster/Science Photo Library
+Churchill Livingstone
+Figure 14.3 Anatomical Travelogue/Science Photo Library
+Figure 3.41 Cross SS Ed. 2013 Underwood’s Pathology: a Clinical 
+Figure 14.14 James Stevenson/Science Photo Library
+Approach 6th edn, Churchill Livingstone: Edinburgh
+Figure 15.1 Biology Media/Science Photo Library
+Figure 4.3 Telser AG, Young JK, Baldwin KM (2007) Elsevier’s inte-
+Figure 16.4 Jean-Claude Révy, ISM/Science Photo Library
+grated histology Mosby: Edinburgh; Young B, Lowe JS, Stevens A 
+Figures 16.5B, 16.67 Prof. P Motta/Dept of Anatomy/University  
+et al (2006) Wheater’s functional histology: a text and colour atlas 
+‘la Sapienza’, Rome/Science Photo Library
+Edinburgh: Churchill Livingstone
+Figure 16.7 Innerspace Imaging/Science Photo Library
+Figure 4.4D Professors PM Motta & S Correr/Science Photo  
+Figure 16.57 Kent Wood/Science Photo Library
+Library
+Figure 16.69 Alain Power and SYRED/Science Photo Library
+Figures 4.15, 10.8A, 12.47 CNRI/Science Photo Library
+Figure 18.8 Professors PM Motta & J Van Blerkom/Science Photo 
+Figures 4.16, 12.26B Eye of Science/Science Photo Library
+Library
+Figure 5.11C Thomas Deerinck, NCMIR/Science Photo Library
+Figure 18.8B Susumu Nishinaga/Science Photo Library
+Figure 5.13C Philippe Plailly/Science Photo Library
+viii
+
+=== PÁGINA 10 ===
+
+Texto:
+Common prefixes, suffixes and roots
+Prefix/suffix/root To do with Examples in the text
+a-/an- lack of anuria, agranulocyte, asystole, anaemia
+ab- away from abduct
+ad- towards adduct
+-aemia of the blood anaemia, hypoxaemia, uraemia, hypovolaemia
+angio- vessel angiotensin, haemangioma
+ante- before, in front of anterior
+anti- against antidiuretic, anticoagulant, antigen, antimicrobial
+baro- pressure baroreceptor
+-blast germ, bud reticuloblast, osteoblast
+brady- slow bradycardia
+broncho- bronchus bronchiole, bronchitis, bronchus
+card- heart cardiac, myocardium, tachycardia
+chole- bile cholecystokinin, cholecystitis, cholangitis
+circum- around circumduction
+cyto-/-cyte cell erythrocyte, cytosol, cytoplasm, cytotoxic
+derm- skin dermatitis, dermatome, dermis
+di- two disaccharide, diencephalon
+dys- difficult dysuria, dyspnoea, dysmenorrhoea, dysplasia
+-ema swelling oedema, emphysema, lymphoedema
+endo- inner endocrine, endocytosis, endothelium
+enter- intestine enterokinase, gastroenteritis
+epi- upon epimysium, epicardium
+erythro- red erythrocyte, erythropoietin, erythropoiesis
+exo- outside exocytosis, exophthalmos
+extra- outside extracellular, extrapyramidal
+-fferent carry afferent, efferent
+gast- stomach gastric, gastrin, gastritis, gastrointestinal
+-gen- origin/production gene, genome, genetic, antigen, pathogen, allergen
+-globin protein myoglobin, haemoglobin
+haem- blood haemostasis, haemorrhage, haemolytic
+hetero- different heterozygous
+homo- the same, steady homozygous, homologous
+ix
+
+=== PÁGINA 11 ===
+
+Texto:
+COMMON PREFIXES, SUFFIXES AND ROOTS
+Prefix/suffix/root To do with Examples in the text
+-hydr- water dehydration, hydrostatic, hydrocephalus
+hepat- liver hepatic, hepatitis, hepatomegaly, hepatocyte
+hyper- excess/above hypertension, hypertrophy, hypercapnia
+hypo- below/under hypoglycaemia, hypotension, hypovolaemia
+intra- within intracellular, intracranial, intraocular
+-ism condition hyperthyroidism, dwarfism, rheumatism
+-itis inflammation appendicitis, hepatitis, cystitis, gastritis
+lact- milk lactation, lactic, lacteal
+lymph- lymph tissue lymphocyte, lymphatic, lymphoedema
+lyso-/-lysis breaking down lysosome, glycolysis, lysozyme
+-mega- large megaloblast, acromegaly, splenomegaly, hepatomegaly
+micro- small microbe, microtubules, microvilli
+myo- muscle myocardium, myoglobin, myopathy, myosin
+neo- new neoplasm, gluconeogenesis, neonate
+nephro- kidney nephron, nephrotic, nephroblastoma, nephrosis
+neuro- nerve neurone, neuralgia, neuropathy
+-oid resembling myeloid, sesamoid, sigmoid
+olig- small oliguria
+-ology study of cardiology, neurology, physiology
+-oma tumour carcinoma, melanoma, fibroma
+-ophth- eye xerophthalmia, ophthalmic, exophthalmos
+-ory referring to secretory, sensory, auditory, gustatory
+os-, osteo- bone osteocyte, osteoarthritis, osteoporosis
+-path- disease pathogenesis, neuropathy, nephropathy
+-penia deficiency of leukopenia, thrombocytopenia
+phag(o)- eating phagocyte, phagocytic
+-plasm substance cytoplasm, neoplasm
+pneumo- lung/air pneumothorax, pneumonia, pneumotoxic
+poly- many polypeptide, polyuria, polycythaemia
+-rrhagia excessive flow menorrhagia
+-rrhoea discharge dysmenorrhoea, diarrhoea, rhinorrhoea
+sarco- muscle sarcomere, sarcoplasm
+-scler hard arteriosclerosis, scleroderma
+sub- under subphrenic, subarachnoid, sublingual
+tachy- excessively fast tachycardia, tachypnoea
+thrombo- clot thrombocyte, thrombosis, thrombin, thrombus
+-tox- poison toxin, cytotoxic, hepatotoxic
+tri- three tripeptide, trisaccharide, trigeminal
+-uria urine anuria, polyuria, haematuria, nocturia, oliguria
+vas, vaso- vessel vasoconstriction, vas deferens, vascular
+x
+
+=== PÁGINA 12 ===
+
+Texto:
+Key
+Orientation compasses are used beside many of the figures, with paired directional terms above and 
+below and on each side of the compass.
+A S
+A/P: anterior/posterior. This indicates that the figure S/I: superior/inferior. This indicates that the figure has 
+has been drawn from above or below using a transverse been drawn from the front, side or the back using either 
+L R P A
+section, and shows the relationship of the structures to a sagittal or frontal section, and shows the relationship of 
+P I
+the front/back of the body. the structures to the top/bottom of the body.
+L/R: left/right. P/A: posterior/anterior.
+e.g. Figure 16.20 e.g. Figure 7.42
+S
+P A
+I
+A
+L R
+Vagus nerve
+Common 
+P
+carotid 
+artery
+Oesophagus
+Trachea
+Anterior aspect
+Cardiac 
+plexus
+Vertebral
+Body Arch of
+foramen
+aorta
+Right 
+Pulmonary
+Pedicle
+bronchus
+trunk
+Transverse 
+Heart
+Right 
+Vertebral
+process
+pulmonary 
+arch
+artery
+Stomach
+Lamina Diaphragm
+Superior articular Spinous 
+process process
+S P
+S/I: superior/inferior. P/D: proximal/distal. This indicates the relationship of 
+M/L: medial/lateral. This indicates that the figure has the structures to their point of attachment to the body.
+M L L M
+been drawn using a sagittal section, and shows the L/M: Lateral/medial.
+I D
+relationship of the structures to the midline of the body. e.g. Figure 16.35
+e.g. Figure 7.35 (posterior view)
+Scaphoid
+Capitate Lunate
+S S
+Triquetrum
+Trapezium
+L M M L
+Pisiform
+Trapezoid
+I I
+Hamate
+Axillary
+1st
+(circumflex)
+metacarpal
+Radial nerve
+nerve
+5th 
+Radial nerve 
+Radial metacarpal
+Proximal
+behind 
+nerve
+phalanx
+humerus
+Distal
+Proximal 
+Median nerve
+phalanx
+Ulnar nerve
+phalanges
+Radial 
+Ulnar 
+nerve
+nerve
+Branch
+Median 
+of radial
+Middle
+nerve
+nerve
+phalanges
+Ulnar Radial
+nerve
+nerve
+P
+L M
+Distal 
+Anterior view Posterior view
+phalanges
+D
+xi
+
+=== PÁGINA 13 ===
+
+Texto:
+KEY
+To help you locate bones of the skeleton, some artwork has either a skull or skeleton orientation icon beside it with the bone(s) under 
+discussion clearly coloured.
+e.g. Figures 16.17 and 16.39
+S
+Coronoid Facet for articulation
+process with acetabulum of pelvis
+L M
+Condylar
+Neck
+process Articular
+I
+surface for
+temporo- Head
+Greater
+mandibular
+trochanter
+joint
+Lesser 
+Ramus
+Intertrochanteric
+trochanter
+line
+Body
+Angle
+S
+A
+P
+Alveolar ridge
+I
+Figure 16.17
+Linea aspera
+Popliteal 
+surface
+Lateral Medial 
+condyle condyle
+Facets for articulation
+with tibia
+Figure 16.39
+xii
+
+=== PÁGINA 14 ===
+
+Texto:
+The body and its 1
+1
+constituents
+	 Introduction	to	the	human	body	 3
+	 Introduction	to	the	chemistry	of	life	 21
+	 The	cells,	tissues	and	organisation	of	the	body	 31
+SECTION
+
+=== PÁGINA 15 ===
+
+Texto:
+This page intentionally left blank
+
+=== PÁGINA 16 ===
+
+Texto:
+1 
+Introduction to 
+the human body
+Levels of structural complexity 4 Introduction to the study of illness 18
+Aetiology	 18
+The internal environment and homeostasis 5
+Pathogenesis	 18
+Homeostasis	 6
+Homeostatic	imbalance	 7
+ANIMATIONS
+Survival needs of the body 8
+Communication	 8
+1.1	 Anatomy	turntable	 4
+Intake	of	raw	materials	and	elimination		
+1.2	 Cardiovascular	(circulatory)	system	 9
+of	waste	 11
+1.3	 Airflow	through	the	lungs	 11
+Protection	and	survival	 13
+1.4	 The	alimentary	canal	 12
+Introduction to ageing 15 1.5	 Urine	flow	 13
+CHAPTER
+
+=== PÁGINA 17 ===
+[IMG:0ad6c5cf:Imagen de página 17 (img_0ad6c5cf_page17.png)]
+
+Texto:
+SECTION 1   The body and its constituents
+The human body is rather like a highly technical and 
+sophisticated machine. It operates as a single entity, but 
+is made up of a number of systems that work inter-
+dependently. Each system is associated with a specific 
+function that is normally essential for the well-being of 
+the individual. Should one system fail, the consequences 
+can extend to others, and may greatly reduce the ability 
+of the body to function normally. Integrated working of 
+the body systems ensures survival. The human body is 
+therefore complex in both structure and function, and this 
+book uses a systems approach to explain the fundamental 
+structures and processes involved.
+Anatomy is the study of the structure of the body and 
+the physical relationships between its constituent parts. 
+Physiology is the study of how the body systems work, 
+and the ways in which their integrated activities maintain 
+life and health of the individual. Pathology is the study of 
+abnormalities and pathophysiology considers how they 
+affect body functions, often causing illness.
+Most body systems become less efficient with age. 
+Physiological decline is a normal part of ageing and 
+should not be confused with illness or disease although 
+some conditions do become more common in older life. 
+Maintaining a healthy lifestyle can not only slow the 
+Figure 1.1	 Coloured scanning electron micrograph of some 
+effects of ageing but also protect against illness in later 
+nerve cells (neurones).	
+life. The general impact of ageing is outlined in this 
+chapter and the effects on body function are explored in 
+more detail in later chapters.
+The final section of this chapter provides a framework distinguished by their size, shape and the dyes they 
+for studying diseases, an outline of mechanisms that absorb when stained in the laboratory. Each cell type has 
+cause disease and some common disease processes. Build- become specialised, enabling it to carry out a particular 
+ing on the normal anatomy and physiology, a systems function that contributes to body needs. Figure 1.1 shows 
+approach is adopted to consider common illnesses at the some highly magnified nerve cells. The specialised func-
+end of the later chapters. tion of nerve cells is to transmit electrical signals (nerve 
+impulses); these are integrated and co-ordinated allowing 
+the millions of nerve cells in the body to provide a rapid 
+and sophisticated communication system. In complex 
+Levels of structural complexity
+organisms such as the human body, cells with similar 
+structures and functions are found together, forming 
+Learning outcome
+tissues. The structure and functions of cells and tissues are 
+After studying this section, you should be able to: explored in Chapter 3.
+Organs are made up of a number of different types of 
+■ describe the levels of structural complexity within 
+tissue and have evolved to carry out a specific function. 
+the body.
+Figure 1.2 shows that the stomach is lined by a layer of 
+epithelial tissue and that its wall contains layers of smooth 
+muscle tissue. Both tissues contribute to the functions of 
+Within the body are different levels of structural organi- the stomach, but in different ways.
+sation and complexity. The most fundamental of these is Systems consist of a number of organs and tissues 
+chemical. Atoms combine to form molecules, of which there that together contribute to one or more survival needs  
+is a vast range in the body. The structures, properties and of the body. For example the stomach is one of several 
+functions of important biological molecules are consid- organs of the digestive system, which has its own spe-
+ered in Chapter 2. cific function. The human body has several systems, 
+Cells are the smallest independent units of living matter which work interdependently carrying out specific  
+and there are trillions of them within the body. They  functions. All are required for health. The structure  
+are too small to be seen with the naked eye, but when and functions of the body systems are considered in  
+magnified using a microscope different types can be later chapters.  1.1
+4
+
+=== PÁGINA 18 ===
+[IMG:0186117c:Imagen de página 18 (img_0186117c_page18.png)]
+[IMG:1451c3a3:Imagen de página 18 (img_1451c3a3_page18.png)]
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+Atoms
+Molecules
+Chemical level
+Cellular level
+(a smooth muscle cell)
+Salivary gland
+Mouth
+Pharynx
+Tissue level
+(smooth muscle tissue)
+Oesophagus
+Stomach
+Serosa
+Liver
+Pancreas
+Small intestine
+Large intestine
+The human being
+Rectum 
+Anus
+Layers of smooth 
+muscle tissue
+System level
+(digestive system)
+Epithelial tissue
+Organ level
+(the stomach)
+Figure 1.2	 The levels of structural complexity.	
+The external environment surrounds the body and is the 
+The internal environment  
+source of oxygen and nutrients required by all body  
+cells. Waste products of cellular activity are eventually 
+and homeostasis
+excreted into the external environment. The skin (Ch. 14) 
+provides an effective barrier between the body tissues 
+Learning outcomes
+and the consistently changing, often hostile, external 
+After studying this section, you should be able to:
+environment.
+The internal environment is the water-based medium in 
+■ define the terms internal environment and 
+which body cells exist. Cells are bathed in fluid called 
+homeostasis
+interstitial or tissue fluid. They absorb oxygen and nutri-
+■ compare and contrast negative and positive 
+ents from the surrounding interstitial fluid, which in turn 
+feedback control mechanisms
+has absorbed these substances from the circulating blood. 
+■ outline the potential consequences of homeostatic 
+Conversely, cellular wastes diffuse into the bloodstream 
+imbalance.
+via the interstitial fluid, and are carried in the blood to 
+the appropriate excretory organ.
+5
+
+=== PÁGINA 19 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Plasma
+Box 1.1 Examples of physiological variables
+Extracellular fluid membrane Intracellular fluid
+Core temperature
+Water and electrolyte concentrations
+pH (acidity or alkalinity) of body fluids
+Blood glucose levels
+Blood and tissue oxygen and carbon dioxide levels
+A
+Blood pressure
+B 
+well-being of the individual. Box 1.1 lists some important 
+physiological variables maintained within narrow limits 
+by homeostatic control mechanisms.
+Control systems
+Homeostasis is maintained by control systems that detect 
+and respond to changes in the internal environment. A 
+control system has three basic components: detector, 
+control centre and effector. The control centre determines 
+C
+the limits within which the variable factor should be 
+maintained. It receives an input from the detector, or 
+sensor, and integrates the incoming information. When 
+the incoming signal indicates that an adjustment is 
+Figure 1.3	 Role of cell membrane in regulating the 
+needed, the control centre responds and its output to the 
+composition of intracellular fluid. A.	Particle	size.	B.	Specific	
+pores	and	channels.	C.	Pumps	and	carries.	 effector is changed. This is a dynamic process that allows 
+constant readjustment of many physiological variables. 
+Nearly all are controlled by negative feedback mechanisms. 
+Positive feedback is much less common but important 
+Each cell is enclosed by its plasma membrane, which 
+examples include control of uterine contractions during 
+provides a selective barrier to substances entering or 
+childbirth and blood clotting.
+leaving. This property, called selective permeability, allows 
+the cell (plasma) membrane (see p. 32) to control the entry 
+Negative feedback mechanisms (Fig. 1.4)
+or exit of many substances, thereby regulating the com-
+Negative feedback means that any movement of such  
+position of its internal environment; several mechanisms 
+a control system away from its normal set point is  
+are involved. Particle size is important as many small 
+negated (reversed). If a variable rises, negative feedback 
+molecules, e.g. water, can pass freely across the mem-
+brings it down again and if it falls, negative feedback 
+brane while large ones cannot and may therefore be con-
+brings it back up to its normal level. The response to a 
+fined to either the interstitial fluid or the intracellular 
+stimulus therefore reverses the effect of that stimulus, 
+fluid (Fig. 1.3A). Pores or specific channels in the plasma 
+keeping the system in a steady state and maintaining 
+membrane admit certain substances but not others  
+homeostasis.
+(Fig. 1.3B). The membrane is also studded with special-
+Control of body temperature is similar to the non-
+ised pumps or carriers that import or export specific sub-
+physiological example of a domestic central heating 
+stances (Fig. 1.3C). Selective permeability ensures that the 
+system. The thermostat (temperature detector) is sensi-
+chemical composition of the fluid inside cells is different 
+tive to changes in room temperature (variable factor). The 
+from the interstitial fluid that bathes them.
+thermostat is connected to the boiler control unit (control 
+centre), which controls the boiler (effector). The thermo-
+Homeostasis
+stat constantly compares the information from the detec-
+The composition of the internal environment is tightly tor with the preset temperature and, when necessary, 
+controlled, and this fairly constant state is called homeo­ adjustments are made to alter the room temperature. 
+stasis. Literally, this term means ‘unchanging’, but in When the thermostat detects the room temperature is 
+practice it describes a dynamic, ever-changing situation low, it switches the boiler on. The result is output of  
+where a multitude of physiological mechanisms and heat by the boiler, warming the room. When the preset 
+measurements are kept within narrow limits. When this temperature is reached, the system is reversed. The ther-
+balance is threatened or lost, there is a serious risk to the mostat detects the higher room temperature and turns the 
+6
+
+=== PÁGINA 20 ===
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+– + – +
+Detector Detector
+(thermostat) (specialised temperature
+sensitive nerve endings)
+Control centre
+(boiler control unit) Control centre
+(groups of cells in the 
+hypothalamus of the brain)
+Turns off Turns on
+Inhibition Stimulation
+Effector
+(boiler)
+                    Effectors
+• skeletal muscles (shivering)
+• blood vessels in the skin (narrow,
+     warm blood kept in body core)
+↑Room temperature
+• behavioural changes (putting on 
+     more clothes, curling up)
+Gradual heat loss from room
+↑Body temperature
+↓Room temperature
+Loss of body heat
+Figure 1.4	 Example of a negative feedback mechanism:	control	
+of	room	temperature	by	a	domestic	boiler.	
+↓Body temperature
+Figure 1.5	 Example of a physiological negative feedback 
+mechanism:	control	of	body	temperature.	
+boiler off. Heat production from the boiler stops and the 
+room slowly cools as heat is lost. This series of events is 
+a negative feedback mechanism that enables continuous 
+self-regulation, or control, of a variable factor within a 
+Positive feedback mechanisms
+narrow range.
+There are only a few of these cascade or amplifier systems 
+Body temperature is one example of a physiological 
+in the body. In positive feedback mechanisms, the stimu-
+variable controlled by negative feedback (Fig. 1.5). When 
+lus progressively increases the response, so that as long 
+body temperature falls below the preset level (close to 
+as the stimulus is continued the response is progressively 
+37°C), this is detected by specialised temperature sensi-
+amplified. Examples include blood clotting and uterine 
+tive nerve endings in the hypothalamus of the brain, 
+contractions during labour.
+where the body’s temperature control centre is located. 
+During labour, contractions of the uterus are stimu-
+This centre then activates mechanisms that raise body 
+lated by the hormone oxytocin. These force the baby’s 
+temperature (effectors). These include:
+head into the uterine cervix stimulating stretch receptors 
+there. In response to this, more oxytocin is released, 
+ stimulation of skeletal muscles causing shivering
+•
+further strengthening the contractions and maintaining 
+ narrowing of the blood vessels in the skin reducing 
+•
+labour. After the baby is born the stimulus (stretching of 
+the blood flow to, and heat loss from, the  
+the cervix) is no longer present so the release of oxytocin 
+peripheries
+stops (see Fig. 9.5, p. 221).
+ behavioural changes, e.g. we put on more clothes or 
+•
+curl up.
+Homeostatic imbalance
+When body temperature rises within the normal range 
+again, the temperature sensitive nerve endings are no This arises when the fine control of a variable factor in 
+longer stimulated, and their signals to the hypothalamus the internal environment is inadequate and its level falls 
+stop. Therefore, shivering stops and blood flow to the outside the normal range. If the control system cannot 
+peripheries returns to normal. maintain homeostasis, an abnormal state develops that 
+Most of the homeostatic controls in the body use nega- may threaten health, or even life itself. Many such situa-
+tive feedback mechanisms to prevent sudden and serious tions, including effects of abnormalities of the physio-
+changes in the internal environment. Many more of these logical variables in Box 1.1, are explained in later 
+are explained in the following chapters. chapters.
+7
+
+=== PÁGINA 21 ===
+[IMG:7fb88e48:Imagen de página 21 (img_7fb88e48_page21.png)]
+
+Texto:
+SECTION 1   The body and its constituents
+them, as well as providing a means of excretion of wastes; 
+Survival needs of the body
+this involves the blood and the cardiovascular and lym-
+phatic systems.
+Learning outcomes
+All communication systems involve receiving, colla-
+ting and responding to appropriate information. There 
+After studying this section, you should be able to:
+are different systems for communicating with the internal 
+■ describe the roles of the body transport systems
+and external environments. Internal communication 
+involves mainly the nervous and endocrine systems; 
+■ outline the roles of the nervous and endocrine 
+these are important in the maintenance of homeostasis 
+systems in internal communication
+and regulation of vital body functions. Communication 
+■ outline how raw materials are absorbed by the 
+with the external environment involves the special senses, 
+body
+and verbal and non-verbal activities, and all of these also 
+■ state the waste materials eliminated from the body
+depend on the nervous system.
+■ outline activities undertaken for protection, 
+defence and survival.
+Transport systems
+Blood (Ch. 4)
+The blood transports substances around the body through 
+a large network of blood vessels. In adults the body  
+By convention, body systems are described separately in 
+contains 5 to 6 litres of blood. It consists of two parts –  
+the study of anatomy and physiology, but in reality they 
+a fluid called plasma and blood cells suspended in the 
+work interdependently. This section provides an intro-
+plasma.
+duction to body activities, linking them to survival needs 
+(Table 1.1). The later chapters build on this framework, 
+Plasma. This is mainly water with a wide range of sub-
+exploring human structure and functions in health and 
+stances dissolved or suspended in it. These include:
+illness using a systems approach.
+ nutrients absorbed from the alimentary canal
+•
+ oxygen absorbed from the lungs
+•
+Communication chemical substances synthesised by body cells, e.g. 
+•
+hormones
+In this section, transport and communication are consid-
+ waste materials produced by all cells to be eliminated 
+•
+ered. Transport systems ensure that all body cells have 
+from the body by excretion.
+access to the very many substances required to support 
+Blood cells. There are three distinct groups, classified 
+according to their functions (Fig. 1.6).
+Table 1.1 Survival needs and related body activities
+Survival need Body activities
+Communication Transport systems: blood, 
+cardiovascular system, 
+lymphatic system
+Internal communication: nervous 
+system, endocrine system
+External communication: special 
+senses, verbal and non-verbal 
+communication
+Intake of raw materials Intake of oxygen
+and elimination of Ingestion of nutrients (eating)
+waste Elimination of wastes: carbon 
+dioxide, urine, faeces
+Protection and survival Protection against the external 
+environment: skin
+Defence against microbial 
+infection: resistance and 
+immunity
+Body movement
+Survival of the species: 
+reproduction and transmission 
+of inherited characteristics Figure 1.6	 Coloured scanning electron micrograph of blood 
+showing red blood cells, white blood cells (yellow) and 
+platelets (pink).	
+8
+
+=== PÁGINA 22 ===
+
+Texto:
+A
+l
+l
+ 
+b
+o
+s
+d
+g
+y
+Introduction to the human body   CHAPTER 1 
+Pulmonary
+Heart circulation
+Left side 
+Right side
+of the heart
+of the heart
+Blood vessels
+Systemic circulation
+Figure 1.7	 The circulatory system.	
+Erythrocytes (red blood cells) transport oxygen and, to 
+a lesser extent, carbon dioxide between the lungs and all 
+body cells. Figure 1.8	 Circulation of the blood through the heart and the 
+pulmonary and systemic circulations.	
+Leukocytes (white blood cells) are mainly concerned with 
+protection of the body against infection and foreign sub-
+The heart muscle is not under conscious (voluntary) 
+stances. There are several types of leukocytes, which carry 
+control. At rest, the heart contracts, or beats, between 65 
+out their protective functions in different ways. These cells 
+and 75 times per minute. The rate is greatly increased 
+are larger and less numerous than erythrocytes.
+when body oxygen requirements are increased, e.g. 
+Platelets (thrombocytes) are tiny cell fragments that 
+during exercise.
+play an essential part in blood clotting.
+The rate at which the heart beats can be counted by 
+Cardiovascular system (Ch. 5) taking the pulse. The pulse can be felt most easily where 
+This consists of a network of blood vessels and the heart a superficial artery can be pressed gently against a bone, 
+(Fig. 1.7).  1.2 usually at the wrist.
+Blood vessels. There are three types:
+Lymphatic system (Ch. 6)
+ arteries, which carry blood away from the heart
+•
+The lymphatic system (Fig. 1.9) consists of a series  
+ veins, which return blood to the heart
+•
+of lymph vessels, which begin as blind-ended tubes in 
+ capillaries, which link the arteries and veins.
+•
+the interstitial spaces between the blood capillaries and 
+tissue cells. Structurally they are similar to veins and 
+Capillaries are tiny blood vessels with very thin walls 
+blood capillaries but the pores in the walls of the lymph 
+consisting of only one layer of cells, which enables 
+capillaries are larger than those of the blood capillaries. 
+exchange of substances between the blood and body 
+Lymph is tissue fluid that also contains material drained 
+tissues, e.g. nutrients, oxygen and cellular waste products. 
+from tissue spaces, including plasma proteins and, some-
+Blood vessels form a network that transports blood to:
+times, bacteria or cell debris. It is transported along 
+ the lungs (pulmonary circulation) where oxygen is 
+•
+lymph vessels and returned to the bloodstream near  
+absorbed from the air in the lungs and, at the same 
+the heart.
+time, carbon dioxide is excreted from the blood into 
+There are collections of lymph nodes situated at various 
+the air
+points along the length of the lymph vessels. Lymph is 
+ cells in all other parts of the body (general or systemic 
+•
+filtered as it passes through the lymph nodes, removing 
+circulation) (Fig. 1.8).
+microbes and other materials.
+Heart. The heart is a muscular sac with four chambers, The lymphatic system also provides the sites for forma-
+which pumps blood round the body and maintains the tion and maturation of lymphocytes, the white blood cells 
+blood pressure. involved in immunity (Ch. 15).
+9
+ 
+n
+t
+i
+u
+s
+L
+s
+u
+e
+s
+
+=== PÁGINA 23 ===
+
+Texto:
+SECTION 1   The body and its constituents
+The peripheral nervous system is a network of nerve fibres, 
+which are either:
+ sensory or afferent nerves that transmit signals from the 
+•
+body to the brain, or
+ motor or efferent nerves, which transmit signals from 
+•
+the brain to the effector organs, such as muscles and 
+glands.
+The somatic (common) senses are pain, touch, heat and 
+Lymph nodes
+cold, and these sensations arise following stimulation of 
+specialised sensory receptors at nerve endings found 
+throughout the skin.
+Lymph vessels
+Nerve endings within muscles and joints respond to 
+changes in the position and orientation of the body, main-
+taining posture and balance. Yet other sensory receptors 
+are activated by stimuli in internal organs and control 
+vital body functions, e.g. heart rate, respiratory rate and 
+blood pressure. Stimulation of any of these receptors sets 
+up impulses that are conducted to the brain in sensory 
+(afferent) nerves.
+Figure 1.9	 The lymphatic system:	lymph	nodes	and	vessels.	
+Communication along nerve fibres (cells) is by elec-
+trical impulses that are generated when nerve endings 
+are stimulated. Nerve impulses (action potentials) travel 
+Brain at great speed, so responses are almost immediate, 
+making rapid and fine adjustments to body functions 
+possible.
+Communication between nerve cells is also required, 
+Spinal cord
+since more than one nerve is involved in the chain  
+of events occurring between the initial stimulus and  
+the reaction to it. Nerves communicate with each other 
+by releasing a chemical (the neurotransmitter) into tiny 
+gaps between them. The neurotransmitter quickly  
+travels across the gap and either stimulates or inhibits  
+Peripheral nerves
+the next nerve cell, thus ensuring the message is 
+transmitted.
+Sensory nerves transmit impulses from the body to 
+Central nervous system appropriate parts of the brain, where the incoming infor-
+mation is analysed and collated. The brain responds by 
+Peripheral nervous system
+sending impulses along motor (efferent) nerves to the 
+appropriate effector organ(s). In this way, many aspects 
+Figure 1.10	 The nervous system.	
+of body function are continuously monitored and adjusted, 
+usually by negative feedback control, and usually subcon-
+sciously, e.g. regulation of blood pressure.
+Internal communication
+Reflex actions are fast, involuntary, and usually pro-
+This is carried out through the activities of the nervous 
+tective motor responses to specific stimuli. They include:
+and endocrine systems.
+ withdrawal of a finger from a very hot surface
+•
+ constriction of the pupil in response to bright light
+•
+Nervous system (Ch. 7)
+ control of blood pressure.
+•
+The nervous system is a rapid communication system. 
+The main components are shown in Figure 1.10. The 
+Endocrine system (Ch. 9)
+central nervous system consists of:
+The endocrine system consists of a number of discrete 
+ the brain, situated inside the skull glands situated in different parts of the body. They syn-
+•
+ the spinal cord, which extends from the base of the thesise and secrete chemical messengers called hormones 
+•
+skull to the lumbar region (lower back). It is protected that circulate round the body in the blood. Hormones 
+from injury as it lies within the bones of the spinal stimulate target glands or tissues, influencing metabolic 
+column. and other cellular activities and regulating body growth 
+10
+
+=== PÁGINA 24 ===
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+and maturation. Endocrine glands detect and respond to 
+Non-verbal communication
+levels of particular substances in the blood, including 
+Posture and movements are often associated with non-
+specific hormones. Changes in blood hormone levels are 
+verbal communication, e.g. nodding the head and shrug-
+usually controlled by negative feedback mechanisms (see 
+ging the shoulders. The skeleton provides the bony 
+Figs 1.5 and 9.8). The endocrine system provides slower 
+framework of the body (Ch. 16), and movement takes 
+and more precise control of body functions than the 
+place at joints between bones. Skeletal muscles move the 
+nervous system.
+skeleton and attach bones to one another, spanning one or 
+In addition to the glands that have a primary endocrine 
+more joints in between. They are stimulated by the part of 
+function, it is now known that many other tissues also 
+the nervous system under voluntary (conscious) control. 
+secrete hormones as a secondary function; some of these 
+Some non-verbal communication, e.g. changes in facial 
+are explored further in Chapter 9.
+expression, may not involve the movement of bones.
+Intake of raw materials and  
+Communication with  
+elimination of waste
+the external environment
+This section considers substances taken into and excreted 
+Special senses (Ch. 8)
+from the body, which involves the respiratory, digestive 
+Stimulation of specialized receptors in sensory organs or 
+and urinary systems. Oxygen, water and food are taken 
+tissues gives rise to the sensations of sight, hearing, 
+in, and carbon dioxide, urine and faeces are excreted.
+balance, smell and taste. Although these senses are 
+usually considered to be separate and different from each 
+other, one sense is rarely used alone (Fig. 1.11). For 
+Intake of oxygen
+example, when the smell of smoke is perceived then other 
+Oxygen gas makes up about 21% of atmospheric air. A 
+senses such as sight and sound are used to try and locate 
+continuous supply is essential for human life because it 
+the source of a fire. Similarly, taste and smell are closely 
+is needed for most chemical activities that take place in 
+associated in the enjoyment, or otherwise, of food. The 
+the body cells. Oxygen is necessary for the series of chem-
+brain collates incoming information with information 
+ical reactions that result in the release of energy from 
+from the memory and initiates a response by setting up 
+nutrients.
+electrical impulses in motor (efferent) nerves to effector 
+The upper respiratory system carries air between the 
+organs, muscles and glands. Such responses enable the 
+nose and the lungs during breathing (Ch. 10). Air passes 
+individual to escape from a fire, or to subconsciously 
+through a system of passages consisting of the pharynx 
+prepare the digestive system for eating.
+(throat, also part of the digestive tract), the larynx (voice 
+box), the trachea, two bronchi (one bronchus to each lung) 
+Verbal communication
+and a large number of bronchial passages (Fig. 1.12). 
+Sound is produced in the larynx when expired air coming 
+These end in alveoli, millions of tiny air sacs in each lung. 
+from the lungs passes through and vibrates the vocal cords 
+They are surrounded by a network of tiny capillaries and 
+(see Fig. 10.8) during expiration. In humans, recognisable 
+are the sites where vital gas exchange between the lungs 
+sounds produced by co-ordinated contraction of the 
+and the blood takes place (Fig. 1.13).  1.3
+muscles of the throat and cheeks, and movements of the 
+Nitrogen, which makes up about 80% of atmospheric 
+tongue and lower jaw, is known as speech.
+air, is breathed in and out, but it cannot be used by the 
+body in gaseous form. The nitrogen needed by the body 
+is obtained by eating protein-containing foods, mainly 
+meat and fish.
+....mmm
+Ingestion of nutrients (eating)
+Nutrition is considered in Chapter 11. A balanced diet is 
+important for health and provides nutrients, substances 
+that are absorbed, usually following digestion, and 
+promote body function, including cell building, growth 
+and repair. Nutrients include water, carbohydrates, pro-
+teins, fats, vitamins and mineral salts. They serve vital 
+functions including:
+ maintenance of water balance within the body
+•
+ provision of fuel for energy production, mainly 
+•
+Figure 1.11	 Combined use of the special senses:	vision,	hearing,	
+smell	and	taste.	 carbohydrates and fats
+11
+
+=== PÁGINA 25 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Pharynx
+Salivary gland
+Nasal cavity
+Larynx
+Oral cavity
+Mouth Pharynx
+Trachea
+Bronchus
+Oesophagus
+Lung
+Stomach
+Liver
+Pancreas
+Large intestine
+Small intestine
+Rectum
+Anus
+Figure 1.12	 The respiratory system.	
+Figure 1.14	 The digestive system.	
+ provision of the building blocks for synthesis of large bile; these substances enter the alimentary canal through 
+•
+and complex molecules, needed by the body. connecting ducts.
+Digestion Metabolism
+The digestive system evolved because food is chemically This is the sum total of the chemical activity in the body. 
+complex and seldom in a form that body cells can use. Its It consists of two groups of processes:
+function is to break down, or digest, food so that it can 
+ anabolism, building or synthesising large and complex 
+•
+be absorbed into the circulation and then used by body 
+substances
+cells. The digestive system consists of the alimentary 
+ catabolism, breaking down substances to provide 
+•
+canal and accessory organs (Fig. 1.14).
+energy and raw materials for anabolism, and 
+substances for excretion as waste.
+Alimentary canal. This is essentially a tube that begins 
+at the mouth and continues through the pharynx, oesopha-
+The sources of energy are mainly dietary carbohydrates 
+gus, stomach, small and large intestines, rectum and 
+and fats. However, if these are in short supply, proteins 
+anus.  1.4
+are used.
+Accessory organs. These are the salivary glands, pancreas 
+and liver (Fig. 1.14), which lie outside the alimentary 
+Elimination of wastes
+canal. The salivary glands and pancreas synthesise  
+Carbon dioxide
+and release digestive enzymes, which are involved in the 
+This is a waste product of cellular metabolism. Because it 
+chemical breakdown of food while the liver secretes  
+dissolves in body fluids to make an acid solution, it must 
+be excreted in appropriate amounts to maintain pH 
+(acidity or alkalinity) within the normal range. The main 
+Arteriole
+route of carbon dioxide excretion is through the lungs 
+Respiratory 
+during expiration.
+bronchiole
+Venule
+Urine
+This is formed by the kidneys, which are part of the 
+Alveoli
+urinary system (Ch. 13). The organs of the urinary system 
+Alveolar 
+are shown in Figure 1.15. Urine consists of water and 
+duct
+waste products mainly of protein breakdown, e.g. urea. 
+Under the influence of hormones from the endocrine 
+Capillaries
+system, the kidneys regulate water balance. They also 
+Figure 1.13	 Alveoli:	the	site	of	gas	exchange	in	the	lungs.	 play a role in maintaining blood pH within the normal 
+12
+
+=== PÁGINA 26 ===
+[IMG:03b93a9e:Imagen de página 26 (img_03b93a9e_page26.png)]
+[IMG:fb9e27c7:Imagen de página 26 (img_fb9e27c7_page26.png)]
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+Kidney
+Ureter
+Bladder
+Urethra
+Figure 1.16	 Coloured scanning electron micrograph of the skin.	
+system with sensory input from the body surfaces. The 
+skin also plays an important role in the regulation of body 
+temperature.
+Figure 1.15	 The urinary system.	
+Defence against infection
+range. The bladder stores urine until it is excreted during 
+micturition.  1.5 The body has many means of self-protection from inva-
+ders, which confer resistance and/or immunity (Ch. 15). 
+Faeces They are divided into two categories: specific and non-
+The waste materials from the digestive system are excreted specific defence mechanisms.
+as faeces during defaecation. They contain indigestible 
+Non-specific defence mechanisms
+food residue that remains in the alimentary canal because 
+These are effective against any invaders. The skin protects 
+it cannot be absorbed and large numbers of microbes.
+most of the body surface. There are also other protective 
+features at body surfaces, e.g. sticky mucus secreted by 
+Protection and survival
+mucous membranes traps microbes and other foreign 
+Body needs and related activities explored in this section 
+materials. Some body fluids contain antimicrobial sub­
+are: protection against the external environment, defence 
+stances, e.g. gastric juice contains hydrochloric acid, which 
+against infection, movement and survival of the species.
+kills most ingested microbes. Following successful inva-
+sion other non-specific processes that counteract poten-
+tially harmful consequences may take place, including the 
+Protection against the  
+inflammatory response (Ch. 15).
+external environment
+The skin (Fig. 1.16) forms a barrier against invasion by 
+Specific defence mechanisms
+microbes, chemicals and dehydration (Ch. 14). It consists 
+The body generates a specific (immune) response against 
+of two layers: the epidermis and the dermis.
+any substance it identifies as foreign. Such substances are 
+The epidermis lies superficially and is composed of 
+called antigens and include:
+several layers of cells that grow towards the surface from 
+ pollen from flowers and plants
+•
+its deepest layer. The skin surface consists of dead flat-
+ bacteria and other microbes
+•
+tened cells that are constantly being rubbed off and 
+ cancer cells or transplanted tissue cells.
+•
+replaced from below. The epidermis provides the barrier 
+between the moist internal environment and the dry Following exposure to an antigen, lifelong immunity 
+atmosphere of the external environment. against further invasion by the same antigen often devel-
+The dermis contains tiny sweat glands that have little ops. Over a lifetime, an individual gradually builds up 
+canals or ducts, leading to the surface. Hairs grow from immunity to millions of antigens. Allergic reactions are 
+follicles in the dermis. The dermis is rich in sensory nerve abnormally powerful immune responses to an antigen 
+endings sensitive to pain, temperature and touch. It is a that usually poses no threat to the body, e.g. the effects 
+vast organ that constantly provides the central nervous of pollen in people with hay fever.
+13
+
+=== PÁGINA 27 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Skeletal muscles
+Tendon
+Uterine tube
+Deferent duct
+Ovary
+Prostate gland
+Uterus
+Penis
+Vagina
+Testis
+Figure 1.17	 The skeletal muscles.	
+Movement
+Movement of the whole body, or parts of it, is essential 
+for many body activities, e.g. obtaining food, avoiding 
+injury and reproduction.
+Most body movement is under conscious (voluntary) 
+control. Exceptions include protective movements that 
+Figure 1.18	 The reproductive systems:	male	and	female.	
+are carried out before the individual is aware of them, e.g. 
+the reflex action of removing one’s finger from a very hot 
+from one generation to the next. Ova (eggs) are produced 
+surface.
+by two ovaries situated in the female pelvis (Fig. 1.18). 
+The musculoskeletal system includes the bones of the 
+During a female’s reproductive years only one ovum 
+skeleton, skeletal muscles and joints. The skeleton provides 
+usually is released at about monthly intervals and it 
+the rigid body framework and movement takes place  
+travels towards the uterus in the uterine tube. In males, 
+at joints between two or more bones. Skeletal muscles 
+spermatozoa are produced in large numbers by the two 
+(Fig. 1.17), under the control of the voluntary nervous 
+testes, situated in the scrotum. From each testis, spermato-
+system, maintain posture and balance, and move the  
+zoa pass through the deferent duct (vas deferens) to the 
+skeleton. A brief description of the skeleton is given in 
+urethra. During sexual intercourse (coitus) the spermato-
+Chapter 3, and a more detailed account of bones, muscles 
+zoa are deposited in the vagina.
+and joints is presented in Chapter 16.
+They then swim upwards through the uterus and fer-
+tilise the ovum in the uterine tube. Fertilisation (Fig. 1.19) 
+Survival of the species
+occurs when a female egg cell or ovum fuses with a male 
+Survival of a species is essential to prevent its extinction. 
+sperm cell or spermatozoon. The fertilised ovum (zygote) 
+This requires the transmission of inherited characteristics 
+then passes into the uterus, embeds itself in the uterine 
+to a new generation by reproduction.
+wall and grows to maturity during pregnancy or gestation, 
+in about 40 weeks.
+Transmission of inherited characteristics
+When the ovum is not fertilised it is expelled from the 
+Individuals with the most advantageous genetic make-up 
+uterus along with the uterine lining as bleeding, known 
+are most likely to survive, reproduce and pass their genes 
+as menstruation. In females, the reproductive cycle consists 
+on to the next generation. This is the basis of natural selec-
+of phases associated with changes in hormone levels 
+tion, i.e. ‘survival of the fittest’. Chapter 17 explores the 
+involving the endocrine system.
+transmission of inherited characteristics.
+A cycle takes around 28 days and they take place con-
+Reproduction (Ch. 18) tinuously between puberty and the menopause, except 
+Successful reproduction is essential in order to ensure the during pregnancy. At ovulation (see Fig. 18.10, p. 457) an 
+continuation of a species and its genetic characteristics ovum is released from one of the ovaries mid-cycle. There 
+14
+
+=== PÁGINA 28 ===
+[IMG:812ad79e:Imagen de página 28 (img_812ad79e_page28.png)]
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+organs are able to repair and replace their tissues, with 
+the notable exceptions of the brain and myocardium 
+(heart muscle). At maturity, many organs have consider-
+able functional reserve, or ‘spare capacity’, which usually 
+declines gradually thereafter. The functional reserve 
+means that considerable loss of function must occur 
+before physiological changes are evident. Alterations in 
+body function during older life need careful assessment 
+as ageing is generally associated with decreasing effi-
+ciency of body organs and/or increasing frailty. Although 
+a predisposing factor for some conditions, the ageing 
+process is not accompanied by any specific illnesses or 
+diseases.
+The process of ageing is poorly understood although 
+it affects people in different ways. There is no single cause 
+known although many theories have been proposed and 
+Figure 1.19	 Coloured scanning electron micrograph showing 
+there is enormous individual variation in the rate of 
+fertilisation	(spermatozoon:	orange,	ovum:	blue).	
+ageing. The lifespan of an individual is influenced by 
+many factors, some of which are hereditary (Ch. 17) and 
+is no such cycle in the male but hormones, similar to those 
+outwith individual control. Others not readily susceptible 
+of the female, are involved in the production and matura-
+to individual influence include poverty, which is associ-
+tion of spermatozoa.
+ated with poor health. However peoples’ lifestyle choices 
+may also strongly influence longevity, e.g. lack of exer-
+cise, cigarette smoking and alcohol misuse contribute to 
+Introduction to ageing
+a shorter lifespan.
+Several common age-associated changes that occur in 
+Learning outcomes
+particular organs and systems are well recognised and 
+include greying hair and wrinkling of the skin. Further 
+After studying this section, you should be able to:
+examples are shown in Figure 1.20 and these and others 
+■ List the main features of ageing
+are highlighted together with their physiological and, 
+■ Outline the implications of ageing human 
+sometimes, clinical consequences at the end of the physi-
+populations.
+ology section in relevant chapters. Increasing age is a risk 
+factor for some diseases, e.g. most cancers, coronary heart 
+disease and dementia.
+After birth many changes occur as the body grows and The World Health Organisation (WHO, 2012) predicts 
+develops to maturity. The peak of mature physiological that the number of people aged 60 years and over globally 
+function is often relatively short lived, as age-related will increase from 605 million to 2 billion between 2000 
+changes begin to impair performance; for example, kidney and 2050 (Fig. 1.21). The 20th century saw the proportion 
+function begins to decline from about 30 years of age. At of older people increasing in high income countries. Over 
+both extremes of the lifespan many aspects of body func- the next 40 years, this trend is predicted to follow in most 
+tion are less efficient, for example temperature regulation areas of the world including low- and middle-income 
+is less effective in infants and older adults. countries. Increasing life expectancy will impact on health 
+Maturity of most body organs occurs during puberty care, and the role of prevention of and early interventions 
+and maximal efficiency during early adulthood. Most in ill-health will become increasingly important.
+15
+
+=== PÁGINA 29 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Common consequences
+Physiological changes
+Nervous system
+• Takes longer to carry out motor action, more prone to falls
+Nervous system
+• Poorer control of e.g. vasodilation, vasoconstriction and
+• Motor control of precise movement diminishes
+   baroreceptor reflex
+• Conduction rate of nerve impulses becomes slower
+Special senses
+Special senses
+• Hearing impairment
+• Ear – hair cells become damaged
+• Difficulty reading without glasses; good light needed for vision
+• Eye – stiffening of the lens; cataracts (opacity of
+• Food may taste bland, smells e.g. burning may go unnoticed
+   the lens)
+Respiratory system
+• Taste and smell – diminished perception
+• Increased risk of infections
+Respiratory system
+• Reduced respiratory minute volume
+• Less mucus produced
+• Less able to respond to changes in arterial blood gas levels
+• Stiffening of ribcage
+Cardiovascular system
+• Decline in respiratory reflexes
+• Increased blood pressure, increased risk of vessel rupture
+Cardiovascular system
+   and haemorrhage
+• Stiffening of blood vessel walls
+• Reduction in cardiac output and cardiac reserve
+• Reduction in cardiac function and efficiency
+Endocrine system
+Endocrine system
+• More prone to type 2 diabetes, especially if overweight
+• Pancreatic islet cells – decline in function of β-cells
+Digestive system
+• Adrenal cortex – oestrogen deficiency in post-
+• Difficulty chewing
+   menopausal women
+• Constipation
+Digestive system
+• Reduced liver metabolism with increased risk of
+• Loss of teeth
+   e.g. drug toxicity
+• Peristalsis reduced
+Urinary system
+• Decline in liver mass
+• Less able to regulate fluid balance
+Urinary system
+• More prone to effects of dehydration and overload
+• Fewer nephrons, lower glomerular filtration rate
+Resistance and immunity
+Resistance and immunity
+• Increased risk of infection
+• Declines
+• Longer healing times
+Musculoskeletal system
+Musculoskeletal system
+• Thinning of bone
+• Increased risk of fractures
+• Stiffening of cartilage and other connective tissue
+• Stiffening of joints
+• Osteoporosis
+Reproductive systems
+• Female menopause
+Reproductive systems
+• Cessation of female reproductive ability
+• Reduced fertility in males
+Figure 1.20	 Effects of ageing on body systems.	
+16
+
+=== PÁGINA 30 ===
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+Percentage aged 60 or over (2012)
+0–9
+10–19
+20–24
+25–29
+30 or over
+Percentage aged 60 or over (2050)
+0–9
+10–19
+20–24
+25–29
+30 or over
+Figure 1.21	 Global ageing trends.	
+17
+
+=== PÁGINA 31 ===
+
+Texto:
+SECTION 1   The body and its constituents
+of a disease may not be known, predisposing (risk) factors 
+Introduction to the study  
+are usually identifiable.
+of illness
+Pathogenesis
+Learning outcomes
+The main processes causing illness or disease are out-
+lined below. Box 1.3 contains a glossary of disease-
+After studying this section, you should be able to:
+associated terminology.
+■ list mechanisms that commonly cause disease
+Inflammation. (p. 377) – This is a tissue response to any 
+■ define the terms aetiology, pathogenesis and 
+kind of tissue damage such as trauma or infection. Inflam-
+prognosis
+matory conditions are recognised by the suffix -itis, e.g. 
+■ name some common disease processes.
+appendicitis.
+Tumours. (p. 55) – These arise when abnormal cells escape 
+body surveillance and proliferate. The rate of their pro-
+In order to understand the specific diseases described in 
+duction exceeds that of normal cell death causing a mass 
+later chapters, knowledge of the relevant anatomy and 
+to develop. Tumours are recognised by the suffix -oma, 
+physiology is necessary, as well as familiarity with the 
+e.g. carcinoma.
+pathological processes outlined below.
+Abnormal immune mechanisms. (p. 385) – These are 
+There are many different illnesses, disorders and  
+responses of the normally protective immune system that 
+diseases, which vary from minor, but often very trouble-
+cause undesirable effects.
+some conditions, to the very serious. The study of abnor-
+malities can be made much easier when a systematic 
+Thrombosis, embolism and infarction. (p. 119) – These 
+approach is adopted. In order to achieve this in later chap-
+are the effects and consequences of abnormal changes in 
+ters where specific diseases are explained, the headings 
+the blood and/or blood vessel walls.
+shown in Box 1.2 will be used as a guide. Causes (aetiology) 
+Degeneration. – This is often associated with normal 
+are outlined first when there are clear links between them 
+ageing but may also arise prematurely when structures 
+and the effects of the abnormality (pathogenesis).
+deteriorate causing impaired function.
+Aetiology Metabolic abnormalities. – These cause undesirable 
+metabolic effects, e.g. diabetes mellitus, page 236.
+Diseases are usually caused by one or more of a limited 
+number of mechanisms that may include: Genetic abnormalities. – These may be either inherited 
+(e.g. phenylketonuria, p. 446) or caused by environmental 
+ genetic abnormalities, either inherited or acquired
+•
+factors such as exposure to ionising radiation (p. 55).
+ infection by micro-organisms, e.g. bacteria, viruses, 
+•
+microbes or parasites, e.g. worms
+ chemicals
+•
+ ionising radiation
+• Box 1.3 Glossary of terminology associated  
+ physical trauma
+•
+with disease
+ degeneration, e.g. excessive use or ageing.
+•
+Acute: a disease with sudden onset often requiring urgent 
+treatment (compare with chronic)
+In some diseases more than one of the aetiological factors 
+Acquired: a disorder which develops any time after birth 
+listed above is involved, while in others, no specific cause 
+(compare with congenital)
+has been identified and these may be described as essen­
+Chronic: a long-standing disorder which cannot usually 
+tial, idiopathic or spontaneous. Although the precise cause 
+be cured (compare with acute)
+Communicable: a disease that can be transmitted (spread) 
+from one individual to another
+Congenital: a disorder which one is born with (compare 
+Box 1.2 Suggested framework for  
+with acquired)
+understanding diseases
+Iatrogenic: a condition that results from healthcare 
+Aetiology: cause of the disease intervention
+Pathogenesis: the nature of the disease process and its Sign: an abnormality seen or measured by people other 
+effect on normal body functioning than the patient
+Complications: other consequences which might arise if Symptom: an abnormality described by the patient
+the disease progresses
+Syndrome: a collection of signs and symptoms which 
+Prognosis: the likely outcome tend to occur together
+18
+
+=== PÁGINA 32 ===
+[IMG:09b57f69:Imagen de página 32 (img_09b57f69_page32.png)]
+
+Texto:
+Introduction to the human body   CHAPTER 1 
+Further reading
+For a range of self-assessment exercises 
+World Health Organization 2012 Good health adds 
+on the topics in this chapter, visit Evolve 
+life to years. Global brief for World Health Day 
+online resources: https://evolve.elsevier
+2012. WHO 2012, Geneva. Available online at 
+.com/Waugh/anatomy/
+http://whqlibdoc.who.int/hq/2012/WHO_DCO_
+WHD_2012.2_eng.pdf (p. 10) Accessed 3 September 
+2013
+19
+
+=== PÁGINA 33 ===
+
+Texto:
+This page intentionally left blank
+
+=== PÁGINA 34 ===
+
+Texto:
+2 
+Introduction to the 
+chemistry of life
+Atoms, molecules and compounds 22
+ANIMATIONS
+Acids, bases and pH 24
+2.1 Molecule formation 23
+Important biological molecules 26
+2.2 Chemical bonding 24
+Carbohydrates  26
+2.3 Diffusion and osmosis 29
+Amino acids and proteins 26
+Lipids 27
+Nucleotides 27
+Enzymes 28
+Movement of substances within body fluids 28
+Body fluids 30
+CHAPTER
+
+=== PÁGINA 35 ===
+
+Texto:
+32
+2 8 18
+SECTION 1   The body and its constituents
+Because living tissues are composed of chemical building 
+blocks, the study of anatomy and physiology depends 
+upon some understanding of biochemistry – the chemistry 
+Electron shells
+of life. This chapter introduces core concepts in chemistry 
+that will underpin the remaining chapters in this book.
+Atoms, molecules  
+Nucleus
+and compounds
+Learning outcomes
+Maximum 
+After studying this section, you should be able to: number of 
+electrons in 
+■ define the following terms: atomic number, atomic 
+each shell
+weight, isotope, molecular weight, ion, electrolyte, 
+pH, acid and alkali
+Figure 2.1 The atom, showing the nucleus and four electron 
+■ describe the structure of an atom
+shells. 
+■ discuss the types of bond that hold molecules 
+together
+Electrons
+■ outline the concept of molar concentration
+■ explain the importance of buffers in the regulation 
+of pH.
+All matter in our universe is built of particles called atoms. 
+An element contains only one type of atom, e.g. carbon, 
+Hydrogen Oxygen Sodium
+Atomic
+sulphur or hydrogen. Substances containing two or more 
+1 8 11
+number
+types of atom combined are called compounds. For instance, 
+Atomic 
+water is a compound containing both hydrogen and 
+1 16 23
+weight
+oxygen atoms.
+There are 92 naturally occurring elements, but the wide 
+Figure 2.2 The atomic structures of the elements hydrogen, 
+variety of compounds making up living tissues are com­
+oxygen and sodium. 
+posed almost entirely of only four: carbon, hydrogen, 
+oxygen and nitrogen. Small amounts (about 4% of body 
+weight) of others are present, including sodium, potas­
+Table 2.1 Characteristics of subatomic particles
+sium, calcium and phosphorus.
+Particle Mass Electric charge
+Atomic structure
+Proton 1 unit 1 positive
+Atoms are mainly empty space, with a tiny central nucleus 
+containing protons and neutrons surrounded by clouds of 
+Neutron 1 unit Neutral
+tiny orbiting electrons (Fig. 2.1). Neutrons carry no electri­
+Electron Negligible 1 negative
+cal charge, but protons are positively charged, and elec­
+trons are negatively charged. Because atoms contain 
+equal numbers of protons and electrons, they carry no net 
+charge.
+is called the atomic number and each element has its own 
+These subatomic particles differ also in terms of their 
+atomic number, unique to its atoms. For instance, hydro­
+mass. Electrons are so small that their mass is negligible, 
+gen has only one proton per nucleus, oxygen has eight 
+but the bigger neutrons and protons carry one atomic 
+and sodium has 11. The atomic numbers of hydrogen, 
+mass unit each. The physical characteristics of electrons, 
+oxygen and sodium are therefore 1, 8 and 11, respectively. 
+protons and neutrons are summarised in Table 2.1.
+The atomic weight of an element is the sum of the protons 
+Atomic number and atomic weight and neutrons in the atomic nucleus.
+What makes one element different from another is the The electrons are shown in Figure 2.1 as though they 
+number of protons in the nuclei of its atoms (Fig. 2.2). This orbit in concentric rings round the nucleus. These shells 
+22
+1    2    3    4
+
+=== PÁGINA 36 ===
+
+Texto:
+Introduction to the chemistry of life   CHAPTER 2 
+represent the different energy levels of the atom’s elec­ Molecules consist of two or more atoms that are chemi­
+trons, not their physical positions. The first energy level cally combined. The atoms may be of the same element, 
+can hold only two electrons and is filled first. The second e.g. a molecule of atmospheric oxygen (O ) contains two 
+2
+energy level can hold only eight electrons and is filled oxygen atoms. Most substances, however, are compounds 
+next. The third and subsequent energy levels hold increas­ and contain two or more different elements, e.g. a water 
+ing numbers of electrons, each containing more than the molecule (H O) contains two hydrogen atoms and an 
+2
+preceding level. oxygen atom.  2.1
+When the atom’s outer electron shell does not contain Compounds containing carbon and hydrogen are clas­
+a stable number of electrons, the atom is reactive and can sified as organic, and all others as inorganic. Living tissues 
+donate, receive or share electrons with one or more other are based on organic compounds, but the body requires 
+atoms to achieve stability. The great number of possible inorganic compounds too.
+combinations of different types of atom yields the wide 
+Covalent and ionic bonds. The vast array of chemical 
+range of substances of which the world is built and on 
+processes on which life is based is completely dependent 
+which biology is based. This is described more fully in the 
+upon the way atoms come together, bind and break apart. 
+section discussing molecules and compounds.
+For example, the humble water molecule is a crucial foun­
+Isotopes. These are atoms of an element in which there dation of all life on Earth. If water was a less stable com­
+is a different number of neutrons in the nucleus. This does pound, and the atoms came apart easily, human biology 
+not affect the electrical activity of these atoms because could never have evolved. On the other hand, the body 
+neutrons carry no electrical charge, but it does affect their is dependent upon the breaking down of various mole­
+atomic weight. For example, there are three forms of the cules (e.g. sugars, fats) to release energy for cellular activi­
+hydrogen atom. The most common form has one proton ties. When atoms are joined together, they form a chemical 
+in the nucleus and one orbiting electron. Another form bond that is generally one of two types: covalent or ionic.
+(deuterium) has one proton and one neutron in the nucleus. 
+Covalent bonds are formed when atoms share their 
+A third form (tritium) has one proton and two neutrons 
+electrons with each other. Most molecules are held 
+in the nucleus and one orbiting electron. Each is an isotope 
+together with this type of bond; it forms a strong and 
+of hydrogen (Fig. 2.3).
+stable link between its constituent atoms. A water mole­
+Because the atomic weight of an element is actually an 
+cule is built using covalent bonds. Hydrogen has one 
+average atomic weight calculated using all its atoms, the 
+electron in its outer shell, but the optimum number for 
+true atomic weight of hydrogen is 1.008, although for 
+this shell is two. Oxygen has six electrons in its outer 
+most practical purposes it can be taken as 1.
+shell, but the optimum number for this shell is eight. 
+Chlorine has an atomic weight of 35.5, because it con­
+Therefore, if one oxygen atom and two hydrogen atoms 
+tains two isotopes, one with an atomic weight of 35 (with 
+combine, each hydrogen atom will share its electron with 
+18 neutrons in the nucleus) and the other 37 (with 20 
+the oxygen atom, giving the oxygen atom a total of eight 
+neutrons in the nucleus). Because the proportion of these 
+outer electrons, making it stable. The oxygen atom shares 
+two forms is not equal, the average atomic weight is 35.5.
+one of its electrons with each of the two hydrogen atoms, 
+so that each hydrogen atom has two electrons in its outer 
+Molecules and compounds
+shell, and they too are stable (Fig. 2.4).
+As mentioned earlier, the atoms of each element have a 
+specific number of electrons around the nucleus. When Ionic bonds are weaker than covalent bonds and are 
+the number of electrons in the outer shell of an element formed when electrons are transferred from one atom to 
+is either the maximum number (Fig. 2.1), or a stable pro­ another. For example, when sodium (Na) combines with 
+portion of this fraction, the element is described as inert chlorine (Cl) to form sodium chloride (NaCl), the only 
+or chemically unreactive, and it will not easily combine 
+with other atoms. These elements are the inert gases – 
+helium, neon, argon, krypton, xenon and radon.
+O
+1 proton 1 proton
+1 proton
+1 neutron 2 neutrons
+H H
+Most common form Occurrence: Occurrence:
+1 in 5000 atoms 1 in  1 000 000 atoms
+Figure 2.4 A water molecule, showing the covalent bonds 
+Figure 2.3 The isotopes of hydrogen. between hydrogen (yellow) and oxygen (green). 
+23
+
+=== PÁGINA 37 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Table 2.2 Examples of normal plasma levels
+Electron 
+Molar  Equivalent concentration 
+transfer
+11 protons 17 protons
+Substance concentrations in other units
+12 neutrons 18 neutrons
+Chloride 97–106 mmol/L 97–106 mEq/L
+Sodium 135–143 mmol/L 135–143 mEqL
+Glucose 3.5–5.5 mmol/L 60–100 mg/100 mL
+Sodium atom (Na) Chlorine atom (Cl)
+Iron 14–35 mmol/L 90–196 mg/100 mL
+11 protons 17 protons
+ act as buffers (p. 24) to resist pH changes in body 
+•
+12 neutrons 18 neutrons
+fluids.
+Many biological compounds, e.g. carbohydrates, are not 
+ionic, and therefore have no electrical properties when 
+dissolved in water. Important electrolytes other than 
++ –
+Sodium ion (Na ) Chloride ion (Cl )
++
+sodium and chloride include potassium (K ), calcium 
+2+ − 3−
+(Ca ), bicarbonate ( ) and phosphate ( ).
+HCO PO
+3 4
+Figure 2.5 Formation of the ionic compound, sodium chloride. 
+Measurement of substances in body fluids
+electron in the outer shell of the sodium atom is trans­
+There is no single way of measuring and expressing  
+ferred to the outer shell of the chlorine atom (Fig. 2.5).
+the concentration of different substances in body fluids. 
+This leaves the sodium atom with eight electrons in its 
+Sometimes the unit used is based on weight in grams  
+outer (second) shell, and therefore stable. The chlorine 
+or fractions of a gram (see also pp. 479–80), e.g. milli­
+atom also has eight electrons in its outer shell, which, 
+grams, micrograms or nanograms. If the molecular weight 
+although not filling the shell, is a stable number. The 
+of the substance is known, the concentration can be 
+sodium atom is now positively charged because it has 
+expressed as moles, millimoles or nanomoles per litre. A 
+given away a negatively charged electron, and the chlo­
+related measure is the milliequivalent (mEq) per litre.
+ride ion is now negatively charged because it has accepted 
+Sometimes it is most convenient to measure the quan­
+sodium’s extra electron. The two atoms, therefore, stick 
+tity of a substance in terms of its activity; insulin, for 
+together because they are carrying opposite, mutually 
+instance, is measured in international units (IU).
+attractive, charges.
+Table 2.2 gives examples of the normal plasma levels 
+When sodium chloride is dissolved in water the ionic 
+of some important substances, given in molar concentra­
+bond breaks and the two atoms separate. The atoms are 
+tions and alternative units.
+charged, because they have traded electrons, so are no 
+longer called atoms, but ions. Sodium, with the positive 
++
+charge, is a cation, written Na , and chloride, being nega­
+Acids, bases and pH
+−
+tively charged, is an anion, written Cl . By convention the 
+pH is the measuring system used to express the concen­
+number of electrical charges carried by an ion is indicated 
++
+tration of hydrogen ions ([H ]) in a fluid, which is an 
+by the superscript plus or minus signs.  2.2
+indicator of its acidity or alkalinity. Living cells are very 
++
+sensitive to changes in [H ], and since the biochemical 
+Electrolytes
+processes of life continually produce or consume hydro­
+An ionic compound, e.g. sodium chloride, dissolved  
+gen ions, sophisticated homeostatic mechanisms in the 
+in water is called an electrolyte because it conducts elec­
+body constantly monitor and regulate pH.
+tricity. Electrolytes are important body constituents 
+An acid substance releases hydrogen ions when in 
+because they:
+solution. On the other hand, a basic (alkaline) substance 
+ conduct electricity, essential for muscle and nerve accepts hydrogen ions, often with the release of hydroxyl 
+•
+−
+function (OH ) ions. A salt releases other anions and cations when 
+ exert osmotic pressure, keeping body fluids in their dissolved; sodium chloride is therefore a salt because in 
+•
+own compartments solution it releases sodium and chloride ions.
+24
+
+=== PÁGINA 38 ===
+
+Texto:
+Introduction to the chemistry of life   CHAPTER 2 
+Acidic Neutral Alkaline
+Gastric Household
+juice Beer Aspirin Urine Blood Semen ammonia
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+Cola Coffee Breast Pure Pancreatic Oven
+milk water juice cleaner
+Figure 2.6 The pH scale. 
+physiological and biochemical processes. Normal meta­
+The pH scale
+bolic activity of body cells constantly produces acids and 
+The standard scale for measurement of hydrogen ion  
+bases, which would tend to alter the pH of the tissue fluid 
+concentration in solution is the pH scale. The scale meas­
+and blood. Chemical buffers, which can reversibly bind 
+ures from 0 to 14, with 7, the midpoint, as neutral; this  
+hydrogen ions, are responsible for keeping body pH 
+is the pH of pure water. Water is a neutral molecule, 
+stable.
+neither acid nor basic (alkaline), because when the mole­
+cule breaks up into its constituent ions, it releases one  
++ −
+Buffers
+H and one OH , which balance one another. With the 
+Despite the constant cellular production of acids and 
+notable exception of gastric juice, most body fluids are 
+bases, body pH is kept stable by systems of buffering 
+close to neutral, because they contain buffers, themselves 
+chemicals in body fluids and tissues. These buffering 
+weak acids and bases, to keep their pH within narrow 
+mechanisms temporarily neutralise fluctuations in pH, 
+ranges.
+but can function effectively only if there is some means 
+A pH reading below 7 indicates an acid solution, 
+by which excess acid or bases can be excreted from the 
+while readings above 7 indicate basic (alkaline) solutions. 
+body. The organs most active in this way are the lungs 
+Figure 2.6 shows the pH of some common fluids (see also, 
+and the kidneys. The lungs are important regulators of 
+p. 479). A change of one whole number on the pH scale 
++
+blood pH because they excrete carbon dioxide (CO ). CO 
+2 2
+indicates a 10­fold change in [H ]. Therefore, a solution of 
++
+increases [H ] in body fluids because it combines with 
+pH 5 contains 10 times as many hydrogen ions as a solu­
+water to form carbonic acid, which then dissociates into 
+tion of pH 6.
+a bicarbonate ion and a hydrogen ion.
+Not all acids ionise completely when dissolved in 
+water. The hydrogen ion concentration is, therefore, a 
++ −
+CO +H O ↔H CO ↔H +HHCO
+2 2 2 3 3
+measure of the amount of dissociated acid (ionised acid) 
+carbon carbonic hydrogen bicarbonate
+water
+rather than of the total amount of acid present. Strong 
+dioxide acid ion
+ion
+acids dissociate more extensively than weak acids, e.g. 
++ −
+The lungs, therefore, help to control blood pH by regu­
+hydrochloric acid dissociates extensively into H and Cl , 
++
++
+lating levels of excreted CO . The brain detects rising [H ] 
+while carbonic acid dissociates much less freely into H 2
+−
+in the blood and stimulates breathing, causing increased 
+and HCO .
+3
++
+CO loss and a fall in [H ]. Conversely, if blood pH 
+Likewise, not all bases dissociate completely. Strong 2
+−
+becomes too basic, the brain can reduce the respiration 
+bases dissociate more fully, i.e. they release more OH 
++
+rate to increase CO levels and increase [H ], decreasing 
+than weaker ones. 2
+pH towards normal (see Ch. 10).
+pH values of body fluids The kidneys regulate blood pH by adjusting the excre­
+The pH of body fluids are generally maintained within tion of hydrogen and bicarbonate ions as required. If pH 
+relatively narrow limits. falls, hydrogen ion excretion is increased and bicarbonate 
+The highly acid pH of the gastric juice is maintained conserved; the reverse happens if pH rises. In addition, 
+by hydrochloric acid secreted by the parietal cells in the the kidneys generate bicarbonate ions as a by­product  
+walls of the gastric glands. The low pH of the stomach of amino acid breakdown in the renal tubules; this  
+fluids destroys microbes and toxins swallowed in food or process also generates ammonium ions, which are rapidly 
+drink. Saliva has a pH of between 5.4 and 7.5, which is excreted.
+the optimum value for the action of salivary amylase, the Other buffer systems include body proteins, which 
++
+enzyme present in saliva which initiates the digestion of absorb excess H , and phosphate, which is particularly 
+carbohydrates. Amylase is destroyed by gastric acid important in controlling intracellular pH. The buffer and 
+when it reaches the stomach. excretory systems of the body together maintain the acid–
+Blood pH is kept between 7.35 and 7.45, and outwith base balance so that the pH range of body fluids remains 
+this narrow range there is severe disruption of normal within normal, but narrow, limits.
+25
+
+=== PÁGINA 39 ===
+
+Texto:
+SECTION 1   The body and its constituents
+molecules combine to form a bigger sugar molecule, a 
+Acidosis and alkalosis
+water molecule is expelled and the bond formed is called 
+The buffer systems described above compensate for most 
+a glycosidic linkage.
+pH fluctuations, but these reserves are limited and, in 
+Glucose, the cells’ preferred fuel molecule, is a mono­
+extreme cases, can become exhausted. When the pH falls 
+saccharide (mono = one; saccharide = sugar). Monosac­
+below 7.35, and all the reserves of alkaline buffers are used 
+charides can be linked together to form bigger sugars, 
+up, the condition of acidosis exists. In the reverse situation, 
+ranging in size from two sugar units (disaccharides), e.g. 
+when the pH rises above 7.45, the increased alkali uses  
+sucrose (table sugar) (Fig. 2.7), to long chains containing 
+up all the acid reserve and the state of alkalosis exists.
+many thousands of monosaccharides, such as starch. 
+Acidosis and alkalosis are both dangerous, particularly 
+Such complex carbohydrates are called polysaccharides.
+to the central nervous system and the cardiovascular 
+Glucose can be broken down in either the presence 
+system. In practice, acidotic conditions are commoner 
+(aerobically) or the absence (anaerobically) of oxygen, but 
+than alkalotic ones, because the body tends to produce 
+the process is much more efficient when O is used. 
+more acid than alkali. Acidosis may follow respiratory 
+2
+During this process, energy, water and carbon dioxide are 
+problems, if the lungs are not excreting CO as efficiently 
+2
+released (pp. 315–6). To ensure a constant supply of 
+as normal, or if the body is producing excess acids (e.g. 
+glucose for cellular metabolism, blood glucose levels are 
+diabetic ketoacidosis, p. 237) or in kidney disease, if renal 
++
+tightly controlled. Functions of sugars include:
+H excretion is reduced. Alkalosis may be caused by loss 
+of acidic substances through vomiting, diarrhoea, endo­
+ providing a ready source of energy to fuel cell 
+•
+crine disorders or diuretic therapy, which stimulates 
+metabolism (p. 313)
+increased renal excretion. Rarely, it may follow increased 
+ providing a form of energy storage, e.g. glycogen 
+•
+respiratory effort, such as in an acute anxiety attack where 
+(p. 310)
+excessive amounts of CO are lost through overbreathing 
+2
+ forming an integral part of the structure of DNA and 
+•
+(hyperventilation).
+RNA (pp. 438, 441)
+ acting as receptors on the cell surface, allowing the 
+•
+cell to recognise other molecules and cells.
+Important biological molecules
+Amino acids and proteins
+Learning outcomes
+Amino acids always contain carbon, hydrogen, oxygen 
+After studying this section, you should be able to:
+and nitrogen, and many in addition carry sulphur. In 
+■ describe in simple terms the chemical nature of 
+human biochemistry, 20 amino acids are used as the prin­
+sugars, proteins, lipids, nucleotides and enzymes
+cipal building blocks of protein, although there are others; 
+for instance, there are some amino acids used only in 
+■ discuss the biological importance of each of these 
+certain proteins, and some are seen only in microbial 
+important groups of molecules.
+products. The amino acids used in human protein synthe­
+sis have a basic common structure, including an amino 
+group (NH ), a carboxyl group (COOH) and a hydrogen 
+2
+Carbohydrates
+atom. What makes one amino acid different from the next 
+Carbohydrates (sugars and starches) are composed of is a variable side chain. The basic structure and three 
+carbon, oxygen and hydrogen. The carbon atoms are nor­ common amino acids are shown in Figure 2.8. As in the 
+mally arranged in a ring, with the oxygen and hydrogen formation of glycosidic linkages, when two amino acids 
+atoms linked to them. The structures of glucose, fructose join up the reaction expels a molecule of water and the 
+and sucrose are shown in Figure 2.7. When two sugar resulting bond is called a peptide bond.
+CH OH CH OH
+2 2
+O O
+O O
+H H HOCH H H H HOCH H
+2 2
+H H
+H O
++ +
+2
+OH H H HO OH H H HO
+HO OH HO CH OH HO O CH OH
+2 2
+H OH OH H H OH OH H
+Glucose Fructose Sucrose Water
+Monosaccharides Disaccharide
+Figure 2.7 The combination of glucose and fructose to make sucrose. 
+26
+
+=== PÁGINA 40 ===
+
+Texto:
+Introduction to the chemistry of life   CHAPTER 2 
+NH NH
+2 2
+H H H
+H C C C H
+Glycerol
+H
+C COOH H C COOH 
+O O O
+R H
+A B
+C O C O C O
+NH
+2
+NH
+2
+FFaatty acidstty acids
+H C COOH 
+H C COOH 
+CH
+2
+CH
+3
+D
+C
+Figure 2.9 Structure of a fat (triglyceride) molecule. 
+Figure 2.8 Amino acid structures. A. Common structure, 
+R = variable side chain. B. Glycine, the simplest amino acid. 
+C. Alanine. D. Phenylalanine. 
+ phospholipids, integral to cell membrane structure. 
+•
+They form a double layer, providing a water­
+repellant barrier separating the cell contents from its 
+Proteins are made from amino acids joined together, 
+environment (p. 32)
+and are the main family of molecules from which the 
+ certain vitamins (p. 278). The fat­soluble vitamins are 
+•
+human body is built. Protein chains can vary in size from 
+A, D, E and K
+a few amino acids long to many thousands. They may 
+ fats (triglycerides), stored in adipose tissue (p. 41) as an 
+•
+exist as simple, single strands of protein, for instance 
+energy source. Fat also insulates the body and protects 
+some hormones, but more commonly are twisted and 
+internal organs. A molecule of fat contains three fatty 
+folded into complex and intricate three­dimensional 
+acids attached to a molecule of glycerol (Fig. 2.9). 
+structures that may contain more than one kind of protein, 
+When fat is broken down under optimal conditions, 
+or incorporate other types of molecule, e.g. haemoglobin 
+more energy is released than when glucose is fully 
+(Fig. 4.6). Such complex structures are stabilised by inter­
+broken down.
+nal bonds between constituent amino acids, and the func­
+Fats are classified as saturated or unsaturated, depending 
+tion of the protein will depend upon the three­dimensional 
+on the chemical nature of the fatty acids present. Satu­
+shape it has been twisted into. One reason why changes 
+rated fat tends to be solid, whereas unsaturated fats are 
+in pH are so damaging to living tissues is that hydrogen 
+fluid.
+ions disrupt these internal stabilising forces and change 
+the shape of the protein (denaturing it), leaving it unable  prostaglandins are important chemicals derived from 
+•
+to function. Many important groups of biologically active fatty acids and are involved in inflammation (p. 377) 
+substances are proteins, e.g.: and other processes.
+ steroids, including important hormones produced by 
+•
+ carrier molecules, e.g. haemoglobin (p. 65)
+•
+the gonads (the ovaries and testes, p. 455 and p. 459) 
+ enzymes (p. 28)
+•
+and adrenal glands (p. 244). Cholesterol is a steroid that 
+ many hormones, e.g. insulin (p. 227)
+•
+stabilises cell membranes and is the precursor of the 
+ antibodies (pp. 381–2).
+•
+hormones mentioned above, as well as being used to 
+Proteins can also be used as an alternative energy source, make bile salts for digestion.
+usually in starvation. The main source of body protein  
+is muscle tissue, so muscle wasting is a feature of 
+Nucleotides
+starvation.
+Nucleic acids
+These are the largest molecules in the body and are built 
+Lipids
+from nucleotides. They include deoxyribonucleic acid 
+The lipids are a diverse group of substances whose 
+(DNA, p. 438) and ribonucleic acid (RNA, p. 441).
+common property is an inability to mix with water (i.e. 
+they are hydrophobic). They are made up mainly of carbon, Adenosine triphosphate (ATP)
+hydrogen and oxygen atoms, and some contain addi­ ATP is a nucleotide built from ribose (the sugar unit), 
+tional elements, like nitrogen or phosphorus. The most adenine (the base) and three phosphate groups attached 
+important groups of lipids include: to the ribose (Fig. 2.10A). It is sometimes called the energy 
+27
+
+=== PÁGINA 41 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Substrates
+Product
+High energy bond
+Adenine
+(the base)
+P Phosphate group
+Active site
+Ribose
+P P
+P
+Enzyme
+(the sugar)
+Adenosine
+Adenosine diphosphate (ADP)
+A B C
+Adenosine triphosphate (ATP)
+A
+Figure 2.11 Action of an enzyme. A. Enzyme and substrates. 
+B. Enzyme–substrate complex. C. Enzyme and product. 
+P
+Energy
+biochemical reactions – that is, they speed the reaction  
+up but are not themselves changed by it, and therefore 
+can be used over and over again. Enzymes are very selec­
+tive and will usually catalyse only one specific reaction. 
+Adenosine P P P Adenosine P P
+The molecule(s) entering the reaction is called the sub­
+ATP ADP
+strate and it binds to a very specific site on the enzyme, 
+called the active site. Whilst the substrate(s) is bound 
+to the active site the reaction proceeds, and once it is 
+complete the product(s) of the reaction breaks away  
+from the enzyme and the active site is ready for use again 
+P
+Energy
+(Fig. 2.11).
+Enzyme action is reduced or stopped altogether if con­
+B
+ditions are unsuitable. Increased or decreased tempera­
+ture is likely to reduce activity, as is any change in pH. 
+Figure 2.10 ATP and ADP. A. Structures. B. Conversion cycle. 
+Some enzymes require the presence of a cofactor, an ion 
+or small molecule that allows the enzyme to bind its 
+substrate(s). Some vitamins act as cofactors.
+currency of the body, which implies that the body has to 
+Enzymes can catalyse both synthetic and breakdown 
+‘earn’ (synthesise) it before it can ‘spend’ it. Many of the 
+reactions, and their names (almost always!) end in ~ase. 
+body’s huge number of reactions release energy, e.g. the 
+When an enzyme catalyses the combination of two or 
+breakdown of sugars in the presence of O . The body 
+2
+more substrates into a larger product, this is called an 
+captures the energy released by these reactions, using it 
+anabolic reaction. Catabolic reactions involve the breakdown 
+to make ATP from adenosine diphosphate (ADP). When 
+of the substrate into smaller products, as occurs during 
+the cells need chemical energy to fuel metabolic activities, 
+the digestion of foods.
+ATP is broken down again into ADP, releasing water, a 
+phosphate group, and energy from the splitting of the 
+high­energy phosphate bond (Fig. 2.10B). Energy genera­
+ted from ATP breakdown fuels muscle contraction, motil­
+Movement of substances within 
+ity of spermatozoa, anabolic reactions and the transport 
+of materials across membranes.
+body fluids
+Enzymes
+Learning outcomes
+Many of the body’s chemical reactions can be reproduced 
+After studying this section, you should be able to:
+in a test­tube. Surprisingly, the rate at which the reactions 
+■ compare and contrast the processes of osmosis and 
+then occur usually plummets to the extent that, for all 
+diffusion
+practical purposes, chemical activity ceases. The cells of 
+■ using these concepts, describe how molecules move 
+the body have developed a solution to this apparent 
+within and between body compartments.
+problem – they are equipped with a huge array of 
+enzymes. Enzymes are proteins that act as catalysts for 
+28
+
+=== PÁGINA 42 ===
+
+Texto:
+Introduction to the chemistry of life   CHAPTER 2 
+Movement of substances within and between body fluids, 
+Osmosis
+sometimes across a barrier such as the cell membrane, is 
+While diffusion of molecules across a semipermeable 
+essential in normal physiology.
+membrane results in equal concentrations on both sides 
+In liquids or gases, molecules distribute from an area 
+of the membrane, osmosis refers specifically to diffusion 
+of high concentration to one of low concentration, assum­
+of water down its concentration gradient. This is usually 
+ing that there is no barrier in the way. Between two such 
+because any other molecules present are too large to 
+areas, there exists a concentration gradient and movement 
+pass through the pores in the membrane. The force with 
+of substances occurs down the concentration gradient, or 
+which this occurs is called the osmotic pressure. Imagine 
+downhill, until the molecules are evenly spread through­
+two solutions of sugar separated by a semipermeable 
+out, i.e. equilibrium is reached. No energy is required for 
+membrane whose pores are too small to let the sugar 
+such movement, so this process is described as passive.
+molecules through. On one side, the sugar solution is 
+There are many examples in the body of substances 
+twice as concentrated as on the other. After a period of 
+moving uphill, i.e. against the concentration gradient; in 
+time, the concentration of sugar molecules will have 
+this case, energy is required, usually from the breakdown 
+equalised on both sides of the membrane, not because 
+of ATP. These processes are described as active. Move­
+sugar molecules have diffused across the membrane, but 
+ment of substances across cell membranes by active trans­
+because osmotic pressure across the membrane ‘pulls’ 
+port is described on page 37.
+water from the dilute solution into the concentrated 
+Passive movement of substances in the body pro­
+solution, i.e. water has moved down its concentration 
+ceeds usually in one of two main ways – diffusion or 
+gradient. Osmosis proceeds until equilibrium is reached, 
+osmosis.  2.3
+at which point the solutions on each side of the mem­
+brane are of the same concentration and are said to  
+Diffusion be isotonic. The importance of careful control of solute 
+Diffusion refers to the movement of molecules from an concentrations in the body fluids can be illustrated by 
+area of high concentration to an area of low concentration, looking at what happens to a cell (e.g. a red blood cell) 
+and occurs mainly in gases, liquids and solutions. Sugar when it is exposed to solutions that differ from normal 
+molecules heaped at the bottom of a cup of coffee that has physiological conditions.
+not been stirred will, in time, become evenly distributed Plasma osmolarity is maintained within a very narrow 
+throughout the liquid by diffusion (Fig. 2.12). The process range because if the plasma water concentration rises, i.e. 
+of diffusion is speeded up if the temperature rises and/ the plasma becomes more dilute than the intracellular 
+or the concentration of the diffusing substance is increased. fluid within the red blood cells, then water will move 
+down its concentration gradient across their membranes 
+Diffusion can also occur across a semipermeable mem­
+and into the red blood cells. This may cause the red blood 
+brane, such as the plasma membrane or the capillary wall. 
+cells to swell and burst. In this situation, the plasma is 
+Only molecules small or soluble enough to cross the 
+said to be hypotonic. Conversely, if the plasma water con­
+membrane can diffuse through. For example, oxygen dif­
+centration falls so that the plasma becomes more concen­
+fuses freely through the walls of the alveoli (airsacs in the 
+trated than the intracellular fluid within the red blood 
+lungs), where oxygen concentrations are high, into the 
+cells (the plasma becomes hypertonic), water passively 
+bloodstream, where oxygen concentrations are low. 
+moves by osmosis from the blood cells into the plasma 
+However, blood cells and large protein molecules in the 
+and the blood cells shrink (Fig. 2.13).
+plasma are too large to cross and so remain in the blood.
+= solute molecule
+A B C
+A Before diffusion B After diffusion
+Figure 2.13 The process of osmosis. Net water movement when a 
+red blood cell is suspended in solutions of varying concentrations 
+Figure 2.12 The process of diffusion: a spoonful of sugar in a cup (tonicity): A. Isotonic solution. B. Hypotonic solution. C. Hypertonic 
+of coffee. solution. 
+29
+
+=== PÁGINA 43 ===
+[IMG:0dff528c:Imagen de página 43 (img_0dff528c_page43.png)]
+
+Texto:
+SECTION 1   The body and its constituents
+Body fluids
+Learning outcomes
+After studying this section, you should be able to:
+■ define the terms intra- and extracellular fluid
+70% intracellular
+■ using examples, explain why homeostatic control 
+fluid (ICF)
+of the composition of these fluids is vital to body 
+function.
+The total body water in adults of average build is about 
+40L, around 60% of body weight. This proportion is 
+7.5%
+higher in babies and young people and in adults below 
+plasma and
+average weight. It is lower in the elderly and in obesity 
+other body
+in all age groups. About 22% of body weight is extracel­
+fluids
+lular water and about 38% is intracellular water. It is also 
+30% extracellular
+lower in females than males, because females have pro­
+22.5% fluid (ECF)
+portionately more adipose than muscle tissue than males, 
+interstitial
+and adipose tissue is only 10% water compared to 75% of fluid
+muscle tissue.
+Most of our total body water is found inside cells 
+(about 70%, or 28L of the average 40L). The remaining 
+Figure 2.14 Distribution of body water in a 70 kg person. 
+30% (12L) is extracellular, mostly in the interstitial fluid 
+bathing the tissues, with nearly all the remainder found 
+in plasma (Fig. 2.14).
+Intracellular fluid
+The composition of intracellular fluid (ICF) is largely con­
+Extracellular fluid
+trolled by the cell itself, because there are selective uptake 
+The extracellular fluid (ECF) consists mainly of blood, 
+and discharge mechanisms present in the cell membrane. 
+plasma, lymph, cerebrospinal fluid and fluid in the inter­
+In some respects, the composition of ICF is very different 
+stitial spaces of the body. Other extracellular fluids are 
+from ECF. For example, sodium levels are nearly 10 times 
+present in very small amounts; their role is mainly in 
+higher in the ECF than in the ICF. This concentration dif­
+lubrication, and they include joint (synovial) fluid, peri­
+ference occurs because, although sodium diffuses into the 
+cardial fluid (around the heart) and pleural fluid (around 
+cell down its concentration gradient, there is a pump in 
+the lungs).
+the membrane that selectively pumps it back out again. 
+Interstitial or intercellular fluid (tissue fluid) bathes all 
+This concentration gradient is essential for the function of 
+the cells of the body except the outer layers of skin. It is 
+excitable cells (mainly nerve and muscle). Conversely, 
+the medium through which substances diffuse from 
+many substances are found inside the cell in significantly 
+blood to body cells, and from cells to blood. Every body 
+higher amounts than outside, e.g. ATP, protein and potas­
+cell in contact with ECF is directly dependent upon the 
+sium. Water, however, passes freely in both directions 
+composition of that fluid for its well­being. Even slight 
+across the cell membrane, and changes in water concen­
+changes can cause permanent damage, therefore, ECF 
+tration of the ECF therefore have immediate consequences 
+composition is closely regulated. For example, a fall in 
+for intracellular water levels (Fig. 2.13).
+plasma potassium levels may cause muscle weakness 
+and cardiac arrhythmia, because of increased excitability 
+of muscle and nervous tissue. Rising blood potassium 
+also interferes with cardiac function, and can even cause 
+the heart to stop beating. Potassium levels in the blood For a range of self-assessment exercises 
+are only one of the many parameters under constant, on the topics in this chapter, visit Evolve 
+careful adjustment by the homeostatic mechanisms of online resources: https://evolve.elsevier
+the body. .com/Waugh/anatomy/
+30
+
+=== PÁGINA 44 ===
+
+Texto:
+3 
+The cells, tissues and 
+organisation of the body
+The cell: structure and functions 32 Neoplasms or tumours 55
+Plasma membrane 32 Causes of neoplasms 55
+Organelles  33 Growth of tumours 56
+The cell cycle 35 Effects of tumours 57
+Transport of substances across cell membranes 36 Causes of death in malignant disease 57
+Tissues 38
+Epithelial tissue 38 ANIMATIONS
+Connective tissue 39
+3.1 Cellular functions compared to  
+Muscle tissue 43
+organ systems 33
+Nervous tissue 44
+3.2 Mitosis 35
+Tissue regeneration 44
+3.3 Selective permeability 36
+Membranes 44
+3.4 Passive transport 36
+Glands 45
+3.5 Active transport 37
+Organisation of the body 46
+3.6 Mucous membrane 45
+Anatomical terms 46
+3.7 Serous membrane 45
+3.8 Synovial membrane 45
+The skeleton 47
+3.9 Vertebral column 48
+Axial skeleton 47
+3.10 Anatomy and physiology  
+Appendicular skeleton 49
+of the abdomen 51
+Cavities of the body 49
+Cranial cavity 49
+Thoracic cavity 49
+Abdominal cavity 51
+Pelvic cavity 52
+Changes in cell size and number 52
+Cell death 54
+CHAPTER
+
+=== PÁGINA 45 ===
+
+Texto:
+SECTION 1   The body and its constituents
+Cells are the body’s smallest functional units. They are Smooth Centrosome
+endoplasmic 
+grouped together to form tissues, each of which has a 
+reticulum
+specialised function, e.g. blood, muscle, bone. Different 
+Centrioles
+tissues are grouped together to form organs, e.g. the heart, 
+stomach and brain. Organs are grouped together to form 
+Nuclear
+systems, each of which performs a particular function that 
+Nucleus
+envelope
+maintains homeostasis and contributes to the health of 
+the individual (see Fig. 1.2, p. 5). For example, the diges-
+Rough 
+Nucleolus
+endoplasmic 
+tive system is responsible for taking in, digesting and 
+reticulum 
+absorbing food, which involves a number of organs, 
+(with Ribosomes
+including the stomach and intestines. The structure and 
+ribosomes)
+functions of cells and types of tissue are explored in this 
+chapter.
+Golgi 
+The terminology used to describe the anatomical rela-
+apparatus
+Mitochondria
+tionships between body parts, the skeleton and the cavi-
+ties within the body are then considered. Plasma membrane
+The final section considers features of benign and 
+Lysosomes Cytoplasm
+malignant tumours, their causes and how they grow and 
+Figure 3.1 The simple cell. 
+may spread.
+The cell: structure and functions
+Plasma membrane
+Learning outcomes
+The plasma membrane (Fig. 3.2) consists of two layers  
+of phospholipids (see p. 27) with proteins and sugars 
+After studying this section, you should be able to:
+embedded in them. In addition to phospholipids, the 
+■ describe the structure of the plasma membrane
+lipid cholesterol is also present. The phospholipid mole-
+cules have a head, which is electrically charged and 
+■ explain the functions of the principal organelles
+hydrophilic (meaning ‘water loving’), and a tail which has 
+■ outline the process of mitosis
+no charge and is hydrophobic (meaning ‘water hating’, 
+Fig. 3.2A). The phospholipid bilayer is arranged like a 
+■ compare and contrast active, passive and bulk 
+transport of substances across cell membranes. sandwich with the hydrophilic heads aligned on the  
+outer surfaces of the membrane and the hydrophobic  
+tails forming a central water-repelling layer. These dif-
+ferences influence the transfer of substances across the 
+membrane.
+The human body develops from a single cell called the 
+zygote, which results from the fusion of the ovum (female 
+Membrane proteins
+egg cell) and the spermatozoon (male sex cell). Cell  
+Those proteins that extend all the way through the mem-
+division follows and, as the fetus grows, cells with  
+brane provide channels that allow the passage of, for 
+different structural and functional specialisations develop, 
+example, electrolytes and non-lipid soluble substances. 
+all with the same genetic make-up as the zygote. Indi-
+Protein molecules on the surface of the plasma membrane 
+vidual cells are too small to be seen with the naked  
+are shown in Figure 3.2B. The membrane proteins perform 
+eye. However, they can be seen when thin slices of  
+several functions:
+tissue are stained in the laboratory and magnified using 
+a microscope. branched carbohydrate molecules attached to the 
+•
+A cell consists of a plasma membrane enclosing a outside of some membrane protein molecules give the 
+number of organelles suspended in a watery fluid called cell its immunological identity
+cytosol (Fig. 3.1). Organelles, literally ‘small organs’,  they can act as receptors (specific recognition sites) for 
+•
+have individual and highly specialised functions, and are hormones and other chemical messengers
+often enclosed in their own membrane within the   some are enzymes (p. 28)
+•
+cytosol. They include: the nucleus, mitochondria, ribo- transmembrane proteins form channels that are filled 
+•
+somes, endo plasmic reticulum, Golgi apparatus, lyso- with water and allow very small, water-soluble ions to 
+somes and the cytoskeleton. The cell contents, excluding cross the membrane
+the nucleus, is the cytoplasm, i.e. the cytosol and other  some are involved in pumps that transport substances 
+•
+organelles. across the membrane.
+32
+
+=== PÁGINA 46 ===
+[IMG:81ef5121:Imagen de página 46 (img_81ef5121_page46.png)]
+[IMG:f89ae35a:Imagen de página 46 (img_f89ae35a_page46.png)]
+
+Texto:
+The cells, tissues and organisation of the body   CHAPTER 3 
+Carbohydrate
+chains
+Phospholipid Membrane protein 
+bilayer molecules
+B
+Head – hydrophilic Cholesterol molecule
+Tail – hydrophobic
+A
+Figure 3.2 The plasma membrane. A. Diagram showing structure. B. Coloured atomic force micrograph of the surface showing plasma 
+proteins. 
+Organelles  3.1
+Nucleus
+All body cells have a nucleus, with the exception of 
+mature erythrocytes (red blood cells). Skeletal muscle 
+fibres and some other cells contain several nuclei. The 
+nucleus is the largest organelle and is contained within 
+the nuclear envelope, a membrane similar to the plasma 
+membrane but with tiny pores through which some sub-
+stances can pass between it and the cytoplasm.
+The nucleus contains the body’s genetic material, in the 
+form of deoxyribonucleic acid (DNA, p. 438); this directs 
+all its metabolic activities. In a non-dividing cell DNA is 
+present as a fine network of threads called chromatin, but 
+when the cell prepares to divide the chromatin forms 
+distinct structures called chromosomes (Fig. 17.1, p. 439). 
+A related substance, ribonucleic acid (RNA) is also found 
+in the nucleus. There are different types of RNA, not all 
+found in the nucleus, but which are in general involved 
+Figure 3.3 Mitochondrion and rough endoplasmic reticulum. 
+in protein synthesis.
+False colour transmission electron micrograph showing 
+Within the nucleus is a roughly spherical structure mitochondrion (orange) and rough endoplasmic reticulum (turquoise) 
+studded with ribosomes (dots). 
+called the nucleolus, which is involved in synthesis (manu-
+facture) and assembly of the components of ribosomes.
+Mitochondria
+the greatest number of mitochondria, e.g. liver, muscle 
+Mitochondria are membranous, sausage-shaped struc-
+and spermatozoa.
+tures in the cytoplasm, sometimes described as the ‘power 
+house’ of the cell (Fig. 3.3). They are central to aerobic Ribosomes
+respiration, the processes by which chemical energy is These are tiny granules composed of RNA and protein. 
+made available in the cell. This is in the form of ATP, They synthesise proteins from amino acids, using RNA 
+which releases energy when the cell breaks it down  as the template (see Fig. 17.5, p. 441). When present in free 
+(see Fig. 2.10, p. 28). Synthesis of ATP is most efficient  units or in small clusters in the cytoplasm, the ribosomes 
+in the final stages of aerobic respiration, a process which make proteins for use within the cell. These include the 
+requires oxygen (p. 315). The most active cell types have enzymes required for metabolism. Metabolic pathways 
+33
+
+=== PÁGINA 47 ===
+[IMG:b2d9b85d:Imagen de página 47 (img_b2d9b85d_page47.png)]
+[IMG:dd16f200:Imagen de página 47 (img_dd16f200_page47.png)]
+
+Texto:
+SECTION 1   The body and its constituents
+consist of a series of steps, each driven by a specific Lysosomes in white blood cells contain enzymes that 
+enzyme. Ribosomes are also found on the outer surface digest foreign material such as microbes.
+of the nuclear envelope and rough endoplasmic reticu-
+Cytoskeleton
+lum (see Fig. 3.3 and below) where they manufacture 
+This consists of an extensive network of tiny protein 
+proteins for export from the cell.
+fibres (Fig. 3.5).
+Endoplasmic reticulum (ER)
+Microfilaments. These are the smallest fibres. They 
+Endoplasmic reticulum is an extensive series of intercon-
+provide structural support, maintain the characteristic 
+necting membranous canals in the cytoplasm (Fig. 3.3). 
+shape of the cell and permit contraction, e.g. actin in 
+There are two types: smooth and rough. Smooth ER syn-
+muscle cells (p. 421).
+thesises lipids and steroid hormones, and is also associ-
+ated with the detoxification of some drugs. Some of the Microtubules. These are larger contractile protein fibres 
+lipids are used to replace and repair the plasma mem- that are involved in movement of:
+brane and membranes of organelles. Rough ER is studded 
+ organelles within the cell
+•
+with ribosomes. These are the site of synthesis of proteins, 
+ chromosomes during cell division
+•
+some of which are ‘exported’ from cells, i.e. enzymes and 
+ cell extensions (see below).
+•
+hormones that leave the parent cell by exocytosis (p. 37) 
+Centrosome. This directs organisation of microtubules 
+to be used by cells elsewhere.
+within the cell. It consists of a pair of centrioles (small 
+clusters of microtubules) and plays an important role in 
+Golgi apparatus
+cell division.
+The Golgi apparatus consists of stacks of closely folded 
+flattened membranous sacs (Fig. 3.4). It is present in all 
+Cell extensions. These project from the plasma mem-
+cells but is larger in those that synthesise and export pro-
+brane in some types of cell and their main components 
+teins. The proteins move from the endoplasmic reticulum 
+are microtubules, which allow movement. They include:
+to the Golgi apparatus where they are ‘packaged’ into 
+ microvilli – tiny projections that contain 
+•
+membrane-bound vesicles. The vesicles are stored and, 
+microfilaments. They cover the exposed surface of 
+when needed, they move to the plasma membrane and 
+certain types of cell, e.g. absorptive cells that line the 
+fuse with it. The contents are expelled (secreted) from the 
+small intestine (see Fig. 3.6). By greatly increasing the 
+cell. This process is called exocytosis (p. 37).
+surface area, microvilli make the structure of these 
+cells ideal for their function – maximising absorption 
+Lysosomes
+of nutrients from the small intestine.
+Lysosomes are small membranous vesicles pinched off 
+ cilia – microscopic hair-like projections containing 
+•
+from the Golgi apparatus. They contain a variety of 
+microtubules that lie along the free borders of some 
+enzymes involved in breaking down fragments of 
+cells (see Fig. 10.12, p. 249). They beat in unison, 
+organelles and large molecules (e.g. RNA, DNA, carbo-
+hydrates, proteins) inside the cell into smaller particles 
+that are either recycled, or extruded from the cell as  
+waste material.
+Figure 3.4 Coloured transmission electron micrograph showing Figure 3.5 Fibroblasts. Fluorescent light micrograph showing their 
+the Golgi apparatus (green). nuclei (purple) and cytoskeletons (yellow and blue). 
+34
+
+=== PÁGINA 48 ===
+[IMG:ccc94972:Imagen de página 48 (img_ccc94972_page48.png)]
+
+Texto:
+Cytokinesis
+Telophase
+Anaphase
+Metaphase
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Prophase
+I
+n
+t
+e
+r
+p
+h
+a
+s
+e
+ 
+–
+ 
+c
+e
+l
+l
+ 
+g
+r
+o
+w
+t
+h
+The cells, tissues and organisation of the body   CHAPTER 3 
+G phase G phase
+2 1
+S phase
+(DNA replication)
+G
+0
+Figure 3.6 Coloured scanning electron micrograph of microvilli 
+in small intestine. 
+Figure 3.7 The cell cycle. 
+moving substances along the surface, e.g. mucus round the cell cycle but enter a resting phase (G ); 
+0
+upwards in the respiratory tract. during this time cells carry out their specific functions, 
+ flagella – single, long whip-like projections, containing e.g. secretion, absorption.
+•
+microtubules, which form the ‘tails’ of spermatozoa  synthesis of DNA (S phase) – the chromosomes 
+•
+(see Fig. 1.19, p. 15) that propel them through the replicate forming two identical copies of DNA  
+female reproductive tract. (see p. 442). Therefore, following the S phase,  
+the cell now has 92 chromosomes, i.e. enough  
+DNA for two cells and is nearly ready to divide 
+The cell cycle
+ by mitosis.
+Many damaged, dead, and worn out cells can be replaced 
+ second gap phase – (G ) there is further growth and 
+• 2
+by growth and division of other similar cells. The fre-
+preparation for cell division.
+quency with which cell division occurs varies with differ-
+ent types of tissue (p. 44). This is normally carefully 
+Mitosis (Figs 3.8 and 3.9)  3.2
+regulated to allow effective maintenance and repair of 
+This is a continuous process involving four distinct stages 
+body tissues. At the end of their natural lifespan, ageing 
+visible by light microscopy.
+cells are programmed to ‘self destruct’ and their compo-
+Prophase. During this stage the replicated chromatin 
+nents are removed by phagocytosis; a process known as 
+becomes tightly coiled and easier to see under the micro-
+apoptosis (p. 54).
+scope. Each of the original 46 chromosomes (called a chro-
+Cells with nuclei have 46 chromosomes and divide by 
+matid at this stage) is paired with its copy in a double 
+mitosis, a process that results in two new genetically iden-
+chromosome unit. The two chromatids are joined to each 
+tical daughter cells. The only exception to this is the for-
+other at the centromere (Fig. 3.8). The mitotic apparatus 
+mation of gametes (sex cells), i.e. ova and spermatozoa, 
+appears; this consists of two centrioles separated by the 
+which takes place by meiosis (p. 442).
+mitotic spindle, which is formed from microtubules. 
+The period between two cell divisions is known as the 
+The centrioles migrate, one to each end of the cell, and 
+cell cycle, which has two phases that can be seen on light 
+the nuclear envelope disappears.
+microscopy: mitosis (M phase) and interphase (Fig. 3.7).
+Metaphase. The chromatids align on the centre of the 
+Interphase
+spindle, attached by their centromeres.
+This is the longer phase and three separate stages are 
+recognised:
+Anaphase. The centromeres separate, and one of each 
+ first gap phase (G ) – the cell grows in size and pair of sister chromatids (now called chromosomes again) 
+• 1
+volume. This is usually the longest phase and most migrates to each end of the spindle as the microtubules 
+variable in length. Sometimes cells do not continue that form the mitotic spindle contract.
+35
+n
+o
+i
+s
+i
+v
+i
+d
+ 
+l
+l
+e
+c
+s
+ 
+–
+i
+ 
+s
+e
+o
+s
+t
+a
+i
+h
+M
+p
+ 
+ 
+ 
+ 
+M
+
+=== PÁGINA 49 ===
+[IMG:68f6ea85:Imagen de página 49 (img_68f6ea85_page49.png)]
+
+Texto:
+SECTION 1   The body and its constituents
+Nuclear
+Centriole
+membrane
+Centromere
+Anaphase
+Mitotic spindle
+Chromatid
+Metaphase
+(replicated
+Prophase
+chromosome)
+Interphase
+Cytokinesis
+Metaphase
+Figure 3.9 Mitosis. Light micrograph showing cells at different 
+stages of reproduction with chromatin/chromatids shown in pink. 
+Sister
+chromatids
+Transport of substances across  
+cell membranes
+Anaphase
+The structure of the plasma membrane provides it with 
+the property of selective permeability, meaning that not all 
+substances can cross it. Those that can, do so in different 
+ways depending on their size and characteristics (see  
+Fig. 1.3, p. 6).  3.3
+Nuclear
+membrane
+Passive transport
+reforms
+This occurs when substances can cross the semipermeable 
+plasma and organelle membranes and move down  
+Telophase
+the concentration gradient (downhill) without using 
+energy.  3.4
+Diffusion
+This was described on page 29. Small molecules diffuse 
+Two identical
+down their concentration gradient:
+daughter cells
+ lipid-soluble materials, e.g. oxygen, carbon dioxide, 
+•
+fatty acids and steroids, cross the membrane by 
+dissolving in the lipid part of the membrane
+ water-soluble materials, e.g. sodium, potassium and 
+•
+Cytokinesis
+calcium, cross the membrane by passing through 
+water-filled channels.
+Figure 3.8 The stages of mitosis. 
+Facilitated diffusion
+This passive process is used by some substances that are 
+unable to diffuse through the semipermeable membrane 
+Telophase. The mitotic spindle disappears, the chromo- unaided, e.g. glucose, amino acids. Specialised protein 
+somes uncoil and the nuclear envelope reforms. carrier molecules in the membrane have specific sites that 
+Following telophase, cytokinesis occurs: the cytosol, attract and bind substances to be transferred, like a lock 
+intracellular organelles and plasma membrane split and key mechanism. The carrier then changes its shape 
+forming two identical daughter cells. and deposits the substance on the other side of the 
+36
+
+=== PÁGINA 50 ===
+
+Texto:
+The cells, tissues and organisation of the body   CHAPTER 3 
+membrane (Fig. 3.10). The carrier sites are specific and can specialised protein carrier molecules that transport sub-
+be used by only one substance. As there are a finite stances across the membrane in either direction (see  
+number of carriers, there is a limit to the amount of a Fig. 3.10). The carrier sites are specific and can be used by 
+substance which can be transported at any time. This is only one substance; therefore the rate at which a sub-
+known as the transport maximum. stance is transferred depends on the number of sites 
+available.
+Osmosis
+Osmosis is passive movement of water down its concen- The sodium–potassium pump
+tration gradient towards equilibrium across a semiper- All cells possess this pump, which indirectly supports 
+meable membrane and is explained on page 29. other transport mechanisms such as glucose uptake,  
+and is essential in maintaining the electrical gradient 
+needed to generate action potentials in nerve and muscle 
+Active transport  3.5
+cells.
+This is the transport of substances up their concentration 
+This active transport mechanism maintains the unequal 
+gradient (uphill), i.e. from a lower to a higher concentra-
++ +
+concentrations of sodium (Na ) and potassium (K ) ions 
+tion. Chemical energy in the form of ATP (p. 27) drives 
+on either side of the plasma membrane. It may use up to 
+30% of cellular ATP (energy) requirements.
+Potassium levels are much higher inside the cell than 
+outside – it is the principal intracellular cation. Sodium 
+Outside surface of
+levels are much higher outside the cell than inside – it is 
+cell membrane
+the principal extracellular cation. These ions tend to 
++
+diffuse down their concentration gradients, K outwards 
++
+and Na into the cell. In order to maintain their concentra-
++
+tion gradients, excess Na is constantly pumped out 
++
+across the cell membrane in exchange for K .
+Bulk transport (Fig. 3.11)
+Inside surface of
+Transfer of particles too large to cross cell membranes 
+cell membrane
+occurs by pinocytosis (‘cell-drinking’) or phagocytosis 
+Carrier protein
+(‘cell-eating’). These particles are engulfed by extensions 
+molecule
+of the cytoplasm (see Fig. 15.1, p. 376) which enclose 
+them, forming a membrane-bound vacuole. Pinocytosis 
+allows the cell to bring in fluid. In phagocytosis larger 
+particles (e.g. cell fragments, foreign materials, microbes) 
+are taken into the cell. Lysosomes then adhere to the 
+vacuole membrane, releasing enzymes which digest the 
+contents.
+Extrusion of waste material by the reverse process 
+through the plasma membrane is called exocytosis. Vesi-
+cles formed by the Golgi apparatus usually leave the  
+cell in this way, as do any indigestible residues of 
+Figure 3.10 Specialised protein carrier molecules involved in 
+facilitated diffusion and active transport. phagocytosis.
+A B C D E F
+Particle engulfed Formation Adhesion of Digestion of Exocytosis
+by plasma of a vacuole lysosomes the particle by
+membrane lysosomal 
+enzymes
+Figure 3.11 Bulk transport across plasma membranes. A–E. Phagocytosis. F. Exocytosis. 
+37
+
+
+=== RESUMEN DEL PROCESAMIENTO ===
+Páginas con texto exitosamente extraído: 48
+Total de imágenes extraídas: 16
+Directorio de imágenes: extracted_images
+
+=== LISTA DE IMÁGENES EXTRAÍDAS ===
+- img_a5b6da12_page1.png (Página 1, Hash: a5b6da12)
+- img_0ad6c5cf_page17.png (Página 17, Hash: 0ad6c5cf)
+- img_0186117c_page18.png (Página 18, Hash: 0186117c)
+- img_1451c3a3_page18.png (Página 18, Hash: 1451c3a3)
+- img_7fb88e48_page21.png (Página 21, Hash: 7fb88e48)
+- img_03b93a9e_page26.png (Página 26, Hash: 03b93a9e)
+- img_fb9e27c7_page26.png (Página 26, Hash: fb9e27c7)
+- img_812ad79e_page28.png (Página 28, Hash: 812ad79e)
+- img_09b57f69_page32.png (Página 32, Hash: 09b57f69)
+- img_0dff528c_page43.png (Página 43, Hash: 0dff528c)
+- img_81ef5121_page46.png (Página 46, Hash: 81ef5121)
+- img_f89ae35a_page46.png (Página 46, Hash: f89ae35a)
+- img_b2d9b85d_page47.png (Página 47, Hash: b2d9b85d)
+- img_dd16f200_page47.png (Página 47, Hash: dd16f200)
+- img_ccc94972_page48.png (Página 48, Hash: ccc94972)
+- img_68f6ea85_page49.png (Página 49, Hash: 68f6ea85)
+
+📝 Nota: Las marcas [IMG:hash:descripción] indican la ubicación de las imágenes extraídas.
+Las imágenes están guardadas en la carpeta 'extracted_images'.

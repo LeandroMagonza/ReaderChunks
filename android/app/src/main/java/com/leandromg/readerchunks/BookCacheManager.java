@@ -118,9 +118,15 @@ public class BookCacheManager {
         }
 
         android.util.Log.d("BookCacheManager", "Using extractor: " + extractor.getClass().getSimpleName());
+        DebugLogger.d("BookCacheManager", "Using extractor: " + extractor.getClass().getSimpleName());
+        DebugLogger.d("BookCacheManager", "Passing bookId to extractor: " + bookId);
 
-        String text = extractor.extractTextFromUri(context, uri);
+        // Pass bookId to extractor for image extraction support
+        String text = extractor.extractTextFromUri(context, uri, bookId);
+        DebugLogger.d("BookCacheManager", "Text extracted, length: " + text.length());
+
         List<String> sentences = SentenceSegmenter.segmentIntoSentences(text);
+        DebugLogger.d("BookCacheManager", "Segmented into " + sentences.size() + " paragraphs");
 
         String title = extractTitleFromFileName(fileName);
         Book book = new Book(bookId, title, fileName, sentences.size());
@@ -142,18 +148,27 @@ public class BookCacheManager {
      */
     public Book processAndCacheTextAsBook(String text, String title) throws IOException {
         android.util.Log.d("BookCacheManager", "Processing text as book. Title: " + title + ", Text length: " + text.length());
+        DebugLogger.d("BookCacheManager", "PROCESSING TEXT: title=" + title + ", length=" + text.length());
+        DebugLogger.d("BookCacheManager", "TEXT PREVIEW: " + text.substring(0, Math.min(200, text.length())));
 
         // Generate a unique book ID based on the text content
         String bookId = generateBookIdFromText(text);
 
         if (isBookCached(bookId)) {
             android.util.Log.d("BookCacheManager", "Book already cached with ID: " + bookId);
+            DebugLogger.d("BookCacheManager", "BOOK ALREADY CACHED: " + bookId);
             return loadBookMeta(bookId);
         }
 
         // Segment the text into sentences/paragraphs
         List<String> sentences = SentenceSegmenter.segmentIntoSentences(text);
         android.util.Log.d("BookCacheManager", "Segmented text into " + sentences.size() + " parts");
+        DebugLogger.d("BookCacheManager", "SEGMENTATION RESULT: " + sentences.size() + " paragraphs");
+
+        // Log first few paragraphs for debugging
+        for (int i = 0; i < Math.min(5, sentences.size()); i++) {
+            DebugLogger.d("BookCacheManager", "PARAGRAPH " + i + ": " + sentences.get(i).substring(0, Math.min(100, sentences.get(i).length())) + "...");
+        }
 
         // Create book object
         Book book = new Book(bookId, title, title + ".txt", sentences.size());

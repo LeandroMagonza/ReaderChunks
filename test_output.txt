@@ -1,0 +1,207 @@
+=== SIMULANDO FLUJO EXACTO DE ANDROID ===
+PDF: pdfconimagenes.pdf
+[PDFBox] Simulando fallo de PDFBox...
+[Hybrid] ? Switching to iText7 fallback
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+[iText7] PDF opened successfully
+[iText7] Pages: 523
+[iText7] Starting image extraction
+[iText7] Images directory: S:\ReaderChunks\android_flow_images
+[iText7] Image already exists: a5b6da1275b9001a46babe22aee978d8.jpg
+[iText7] Successfully processed image: a5b6da1275b9001a46babe22aee978d8 (303801 bytes) from page 1
+[iText7] Saving new image: d18bbf20fdeea3142e1912515d6a6b57.jpg from page 7
+[iText7] Error saving image d18bbf20fdeea3142e1912515d6a6b57.jpg: The color space /Indexed is not supported.
+[iText7] Image file missing or empty: d18bbf20fdeea3142e1912515d6a6b57.jpg
+[iText7] Saving new image: 0372b4c1d411e96e5f4abc6b8db0dc7b.jpg from page 7
+[iText7] Error saving image 0372b4c1d411e96e5f4abc6b8db0dc7b.jpg: The color space /Indexed is not supported.
+[iText7] Image file missing or empty: 0372b4c1d411e96e5f4abc6b8db0dc7b.jpg
+[iText7] Saving new image: 796fd3cd147b81bf80426f9b5ae1d113.jpg from page 7
+[iText7] Error saving image 796fd3cd147b81bf80426f9b5ae1d113.jpg: The color space /Indexed is not supported.
+[iText7] Image file missing or empty: 796fd3cd147b81bf80426f9b5ae1d113.jpg
+[iText7] Saving new image: 7a55ee3a306d4cc430921393c8d9c5dc.jpg from page 7
+[iText7] Error saving image 7a55ee3a306d4cc430921393c8d9c5dc.jpg: The color space /Indexed is not supported.
+[iText7] Image file missing or empty: 7a55ee3a306d4cc430921393c8d9c5dc.jpg
+[iText7] Image already exists: 0ad6c5cfa6f58d46b12c4ebd6a07a5af.jpg
+[iText7] Successfully processed image: 0ad6c5cfa6f58d46b12c4ebd6a07a5af (109145 bytes) from page 17
+[iText7] Image already exists: 0186117c14e28b778d6af7430fa16ada.jpg
+[iText7] Successfully processed image: 0186117c14e28b778d6af7430fa16ada (33186 bytes) from page 18
+[iText7] Image already exists: 1451c3a3bff6a444a922e0fa949578eb.jpg
+[iText7] Successfully processed image: 1451c3a3bff6a444a922e0fa949578eb (31856 bytes) from page 18
+[iText7] Image already exists: 7fb88e48145d2e1ff5c87db9dbe9413f.jpg
+[iText7] Successfully processed image: 7fb88e48145d2e1ff5c87db9dbe9413f (46789 bytes) from page 21
+[iText7] Image already exists: 03b93a9eca570514ab91424217e42ce8.jpg
+[iText7] Successfully processed image: 03b93a9eca570514ab91424217e42ce8 (13051 bytes) from page 26
+[iText7] Image already exists: fb9e27c7d3919fcba1ae85e7364e69d2.jpg
+[iText7] Successfully processed image: fb9e27c7d3919fcba1ae85e7364e69d2 (116957 bytes) from page 26
+[iText7] Image already exists: 812ad79ee64678d4d754953e1e63c96b.jpg
+[iText7] Successfully processed image: 812ad79ee64678d4d754953e1e63c96b (45690 bytes) from page 28
+[iText7] Image already exists: 09b57f69ffae15153df1dd69c325819d.jpg
+[iText7] Successfully processed image: 09b57f69ffae15153df1dd69c325819d (2880 bytes) from page 32
+[iText7] Image already exists: 0dff528c89750e446f73c044fc887b85.jpg
+[iText7] Successfully processed image: 0dff528c89750e446f73c044fc887b85 (2880 bytes) from page 43
+[iText7] Image already exists: 81ef5121cd0a465f6cd032b7cd24b2ff.jpg
+[iText7] Successfully processed image: 81ef5121cd0a465f6cd032b7cd24b2ff (37603 bytes) from page 46
+[iText7] Image already exists: f89ae35ac49bdee585f85fc86cc1bb67.jpg
+[iText7] Successfully processed image: f89ae35ac49bdee585f85fc86cc1bb67 (99904 bytes) from page 46
+[iText7] Image already exists: b2d9b85dc4754ef15d8970b76a0334a2.jpg
+[iText7] Successfully processed image: b2d9b85dc4754ef15d8970b76a0334a2 (133872 bytes) from page 47
+[iText7] Image already exists: dd16f200eff1f0480917ac42f2b353ef.jpg
+[iText7] Successfully processed image: dd16f200eff1f0480917ac42f2b353ef (112618 bytes) from page 47
+[iText7] Image already exists: ccc94972086bdfc2d5b3ab3e681dffc5.jpg
+[iText7] Successfully processed image: ccc94972086bdfc2d5b3ab3e681dffc5 (64312 bytes) from page 48
+[iText7] Image already exists: 68f6ea85ded19cd3d682b1050e367a9a.jpg
+[iText7] Successfully processed image: 68f6ea85ded19cd3d682b1050e367a9a (49721 bytes) from page 49
+[iText7] Image extraction completed. Total images: 16
+[iText7] Extracted 16 images
+[iText7] Processing 100 pages...
+[iText7] Added image marker: [IMG:a5b6da1275b9001a46babe22aee978d8:Imagen de la página 1]
+[iText7] Page 2: 75 characters, 1 paragraphs
+[iText7] Page 3: 188 characters, 1 paragraphs
+[iText7] Page 4: 517 characters, 1 paragraphs
+[iText7] Page 5: 2909 characters, 1 paragraphs
+[iText7] Page 6: 956 characters, 1 paragraphs
+[iText7] Page 8: 2609 characters, 1 paragraphs
+[iText7] Page 9: 5005 characters, 1 paragraphs
+[iText7] Page 10: 1504 characters, 1 paragraphs
+[iText7] Page 11: 2091 characters, 1 paragraphs
+[iText7] Page 12: 1809 characters, 1 paragraphs
+[iText7] Page 13: 577 characters, 1 paragraphs
+[iText7] Page 14: 175 characters, 1 paragraphs
+[iText7] Page 15: 34 characters, 1 paragraphs
+[iText7] Page 16: 551 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:0ad6c5cfa6f58d46b12c4ebd6a07a5af:Imagen de la página 17]
+[iText7] Page 17: 4146 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:0186117c14e28b778d6af7430fa16ada:Imagen de la página 18]
+[iText7] Added image marker: [IMG:1451c3a3bff6a444a922e0fa949578eb:Imagen de la página 18]
+[iText7] Page 18: 1545 characters, 1 paragraphs
+[iText7] Page 19: 4093 characters, 1 paragraphs
+[iText7] Page 20: 3401 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:7fb88e48145d2e1ff5c87db9dbe9413f:Imagen de la página 21]
+[iText7] Page 21: 3213 characters, 1 paragraphs
+[iText7] Page 22: 3182 characters, 3 paragraphs
+[iText7] Page 23: 3413 characters, 1 paragraphs
+[iText7] Page 24: 4448 characters, 1 paragraphs
+[iText7] Page 25: 2572 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:03b93a9eca570514ab91424217e42ce8:Imagen de la página 26]
+[iText7] Added image marker: [IMG:fb9e27c7d3919fcba1ae85e7364e69d2:Imagen de la página 26]
+[iText7] Page 26: 3153 characters, 1 paragraphs
+[iText7] Page 27: 3164 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:812ad79ee64678d4d754953e1e63c96b:Imagen de la página 28]
+[iText7] Page 28: 3421 characters, 1 paragraphs
+[iText7] Page 29: 2260 characters, 1 paragraphs
+[iText7] Page 30: 216 characters, 1 paragraphs
+[iText7] Page 31: 4018 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:09b57f69ffae15153df1dd69c325819d:Imagen de la página 32]
+[iText7] Page 32: 451 characters, 1 paragraphs
+[iText7] Page 33: 34 characters, 1 paragraphs
+[iText7] Page 34: 372 characters, 1 paragraphs
+[iText7] Page 35: 3141 characters, 1 paragraphs
+[iText7] Page 36: 4945 characters, 1 paragraphs
+[iText7] Page 37: 3874 characters, 1 paragraphs
+[iText7] Page 38: 4625 characters, 1 paragraphs
+[iText7] Page 39: 4228 characters, 1 paragraphs
+[iText7] Page 40: 3650 characters, 1 paragraphs
+[iText7] Page 41: 3141 characters, 1 paragraphs
+[iText7] Page 42: 4527 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:0dff528c89750e446f73c044fc887b85:Imagen de la página 43]
+[iText7] Page 43: 3631 characters, 1 paragraphs
+[iText7] Page 44: 1017 characters, 1 paragraphs
+[iText7] Page 45: 4109 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:81ef5121cd0a465f6cd032b7cd24b2ff:Imagen de la página 46]
+[iText7] Added image marker: [IMG:f89ae35ac49bdee585f85fc86cc1bb67:Imagen de la página 46]
+[iText7] Page 46: 2619 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:b2d9b85dc4754ef15d8970b76a0334a2:Imagen de la página 47]
+[iText7] Added image marker: [IMG:dd16f200eff1f0480917ac42f2b353ef:Imagen de la página 47]
+[iText7] Page 47: 3456 characters, 1 paragraphs
+[iText7] Added image marker: [IMG:ccc94972086bdfc2d5b3ab3e681dffc5:Imagen de la página 48]
+[iText7] Page 48: 3309 characters, 10 paragraphs
+[iText7] Added image marker: [IMG:68f6ea85ded19cd3d682b1050e367a9a:Imagen de la página 49]
+[iText7] Page 49: 1997 characters, 1 paragraphs
+[iText7] Page 50: 3122 characters, 1 paragraphs
+[iText7] Page 51: 3373 characters, 1 paragraphs
+[iText7] Page 52: 2632 characters, 1 paragraphs
+[iText7] Page 53: 3817 characters, 1 paragraphs
+[iText7] Page 54: 1985 characters, 1 paragraphs
+[iText7] Page 55: 2396 characters, 1 paragraphs
+[iText7] Page 56: 4001 characters, 1 paragraphs
+[iText7] Page 57: 3031 characters, 1 paragraphs
+[iText7] Page 58: 3254 characters, 1 paragraphs
+[iText7] Page 59: 3269 characters, 1 paragraphs
+[iText7] Page 60: 2048 characters, 1 paragraphs
+[iText7] Page 61: 2936 characters, 1 paragraphs
+[iText7] Page 62: 2713 characters, 1 paragraphs
+[iText7] Page 63: 1012 characters, 1 paragraphs
+[iText7] Page 64: 1898 characters, 1 paragraphs
+[iText7] Page 65: 1998 characters, 1 paragraphs
+[iText7] Page 66: 1387 characters, 1 paragraphs
+[iText7] Page 67: 811 characters, 1 paragraphs
+[iText7] Page 68: 4243 characters, 1 paragraphs
+[iText7] Page 69: 4678 characters, 1 paragraphs
+[iText7] Page 70: 4354 characters, 1 paragraphs
+[iText7] Page 71: 34 characters, 1 paragraphs
+[iText7] Page 72: 182 characters, 1 paragraphs
+[iText7] Page 73: 34 characters, 1 paragraphs
+[iText7] Page 74: 773 characters, 1 paragraphs
+[iText7] Page 75: 3792 characters, 1 paragraphs
+[iText7] Page 76: 4045 characters, 1 paragraphs
+[iText7] Page 77: 646 characters, 1 paragraphs
+[iText7] Page 78: 3421 characters, 3 paragraphs
+[iText7] Page 79: 3882 characters, 1 paragraphs
+[iText7] Page 80: 5349 characters, 1 paragraphs
+[iText7] Page 81: 2895 characters, 1 paragraphs
+[iText7] Page 82: 2894 characters, 1 paragraphs
+[iText7] Page 83: 4598 characters, 1 paragraphs
+[iText7] Page 84: 3705 characters, 1 paragraphs
+[iText7] Page 85: 528 characters, 1 paragraphs
+[iText7] Page 86: 4141 characters, 1 paragraphs
+[iText7] Page 87: 4727 characters, 1 paragraphs
+[iText7] Page 88: 4623 characters, 1 paragraphs
+[iText7] Page 89: 3454 characters, 1 paragraphs
+[iText7] Page 90: 4370 characters, 1 paragraphs
+[iText7] Page 91: 4467 characters, 1 paragraphs
+[iText7] Page 92: 3026 characters, 1 paragraphs
+[iText7] Page 93: 34 characters, 1 paragraphs
+[iText7] Page 94: 1231 characters, 1 paragraphs
+[iText7] Page 95: 2318 characters, 3 paragraphs
+[iText7] Page 96: 3601 characters, 1 paragraphs
+[iText7] Page 97: 4576 characters, 1 paragraphs
+[iText7] Page 98: 4789 characters, 1 paragraphs
+[iText7] Page 99: 3544 characters, 1 paragraphs
+[iText7] Page 100: 3688 characters, 1 paragraphs
+[iText7] Extraction completed: 98 pages with text, 128 total paragraphs
+[iText7] Text extraction completed successfully
+
+=== RESULTADO ===
+Archivo generado: android_flow_result.txt
+Longitud: 267865 caracteres
+Primeros 500 caracteres:
+--------------------------------------------------
+[IMG:a5b6da1275b9001a46babe22aee978d8:Imagen de la página 1]
+
+Ross and Wilson 
+Anatomy 
+& 
+Physiology 
+in Health and Illness
+12th Edition
+
+For Elsevier:
+Content Strategist: Mairi McCubbin
+Content Development Specialist: Sheila Black
+Project Manager: Caroline Jones
+Designer: Christian Bilbow
+Illustration Manager: Jennifer Rose
+
+Ross and Wilson 
+Anatomy 
+&
+Physiology 
+in Health and Illness
+12th Edition
+Anne Waugh BSc(Hons) MSc CertEd SRN RNT FHEA
+Senior Teaching Fellow and Director of Academic Qua
+--------------------------------------------------
+
+[Hybrid] ? iText7 processed PDF successfully
